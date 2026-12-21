@@ -1,0 +1,935 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Radiyo Desktop — screen mockups</title>
+<style>
+  :root{
+    --paper:#F9FAF9; --surface:#FFFFFF; --raised:#EAECEA; --border:#E3E5E3;
+    --text:#181A19; --muted:#515452; --faint:#8A8D8A;
+    --accent:#4E7832; --on-accent:#FFFFFF; --accent-ink:#3D6126;
+    --live:#E2503F; --live-ink:#B03A2A; --sidebar:#F3F5F2; --hover:#ECF0E9;
+    --shadow:0 1px 2px rgba(24,26,25,.04), 0 8px 20px rgba(24,26,25,.05);
+    --big-shadow:0 12px 40px rgba(24,26,25,.16);
+    --scrim:rgba(16,19,16,.28);
+  }
+  body.dark{
+    --paper:#101310; --surface:#1A1E19; --raised:#232822; --border:#333A30;
+    --text:#F2F5EF; --muted:#A9B1A3; --faint:#7C8578;
+    --accent:#A5CE84; --on-accent:#10140D; --accent-ink:#A5CE84;
+    --live:#FF7A69; --live-ink:#FF9A8C; --sidebar:#0C0F0C; --hover:#20261E;
+    --shadow:none; --big-shadow:0 16px 50px rgba(0,0,0,.6); --scrim:rgba(0,0,0,.55);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%;overflow:hidden;background:#0B0D0B;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;
+    -webkit-font-smoothing:antialiased}
+  body{display:block;padding:0}
+  #stage{width:1440px;height:900px;flex:none;margin:0 auto;zoom:.78}
+  .app{width:1440px;height:900px;display:grid;grid-template-columns:236px 1fr;grid-template-rows:1fr 82px;
+    background:var(--paper);color:var(--text);font-size:14px;overflow:hidden}
+  .mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-variant-numeric:tabular-nums}
+  .ic{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+  .ic.sm{width:15px;height:15px}
+  .ic.fill{fill:currentColor;stroke:none}
+
+  /* ---------- sidebar ---------- */
+  .sidebar{grid-row:1/2;border-right:1px solid var(--border);background:var(--sidebar);
+    display:flex;flex-direction:column;padding:16px 12px 10px;gap:4px;min-height:0}
+  .brand{display:flex;align-items:center;gap:9px;padding:4px 8px 16px}
+  .brand svg{width:26px;height:26px}
+  .brand b{font-size:17px;font-weight:650;letter-spacing:-.2px}
+  .eyebrow{font-size:10px;font-weight:650;letter-spacing:1.1px;color:var(--faint);text-transform:uppercase}
+  .nav{display:flex;flex-direction:column;gap:2px}
+  .nav a{display:flex;align-items:center;gap:10px;height:34px;padding:0 10px;border-radius:9px;
+    font-size:13.5px;color:var(--muted);text-decoration:none;position:relative}
+  .nav a.active{background:var(--hover);color:var(--text);font-weight:600}
+  .nav a.active:before{content:"";position:absolute;left:0;top:9px;bottom:9px;width:3px;border-radius:2px;background:var(--accent)}
+  .nav a .count{margin-left:auto;font-size:11px;color:var(--faint)}
+  .side-sep{height:1px;background:var(--border);margin:14px 8px 12px}
+  .side-head{display:flex;align-items:center;justify-content:space-between;padding:0 10px 8px}
+  .side-head a{color:var(--muted);font-size:11.5px;text-decoration:none}
+  .mini{display:flex;align-items:center;gap:9px;padding:5px 8px;border-radius:8px;min-height:40px}
+  .mini:hover{background:var(--hover)}
+  .mini .art{width:26px;height:26px;border-radius:4px;font-size:8px}
+  .mini .t{min-width:0}
+  .mini .t b{display:block;font-size:12px;font-weight:550;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .mini .t span{font-size:10.5px;color:var(--faint)}
+  .side-foot{margin-top:auto;padding:10px 4px 2px;display:flex;flex-direction:column;gap:8px}
+  .theme3{display:flex;padding:2px;border-radius:8px;background:var(--raised);gap:2px}
+  .theme3 span{flex:1;text-align:center;font-size:10.5px;padding:4px 0;border-radius:6px;color:var(--faint)}
+  .theme3 span.on{background:var(--surface);color:var(--text);font-weight:600;box-shadow:var(--shadow)}
+
+  /* ---------- main ---------- */
+  .main{grid-row:1/2;display:flex;min-width:0;min-height:0}
+  .viewwrap{flex:1;display:flex;flex-direction:column;min-width:0;min-height:0}
+  .topbar{height:54px;flex:none;display:flex;align-items:center;gap:12px;padding:0 26px}
+  .topsearch{display:flex;align-items:center;gap:9px;height:32px;width:320px;padding:0 10px;border-radius:9px;
+    background:var(--raised);color:var(--faint);font-size:12.5px}
+  .topsearch kbd{margin-left:auto;font-family:inherit;font-size:10.5px;color:var(--faint);
+    border:1px solid var(--border);border-radius:4px;padding:1px 5px;background:var(--surface)}
+  .topbar .grow{flex:1}
+  .pill{display:inline-flex;align-items:center;gap:6px;height:28px;padding:0 10px;border-radius:999px;
+    background:var(--raised);font-size:11.5px;color:var(--muted)}
+  .view{flex:1;overflow:hidden;padding:2px 26px 18px;min-height:0;position:relative}
+  .page{height:100%;display:flex;flex-direction:column;min-height:0}
+  .pagehead{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;padding:4px 0 18px}
+  .pagehead h1{font-size:30px;font-weight:600;letter-spacing:-.7px;margin:0}
+  .pagehead p{margin:5px 0 0;font-size:13px;color:var(--muted)}
+  .backlink{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;color:var(--faint);margin-bottom:6px}
+  .head-actions{display:flex;gap:8px;align-items:center}
+  .btn{height:32px;padding:0 13px;border-radius:9px;border:1px solid transparent;background:var(--accent);
+    color:var(--on-accent);font-size:12.5px;font-weight:600;display:inline-flex;align-items:center;gap:7px;font-family:inherit}
+  .btn.ghost{background:var(--surface);border-color:var(--hairline,#E3E5E3);color:var(--text);font-weight:500}
+  .btn.quiet{background:transparent;color:var(--muted);font-weight:500;border-color:var(--border)}
+  .btn.sm{height:28px;font-size:11.5px;padding:0 10px;border-radius:8px}
+  a.link{color:var(--accent-ink);font-size:12px;font-weight:550;text-decoration:none}
+
+  /* art */
+  .art{width:44px;height:44px;border-radius:5px;flex:none;position:relative;display:grid;place-items:center;
+    color:#fff;font-weight:700;font-size:11px;letter-spacing:.4px;overflow:hidden}
+  .art .dot{position:absolute;right:4px;top:4px;width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,.65)}
+  .art.lg{width:76px;height:76px;border-radius:7px;font-size:17px}
+
+  /* featured */
+  .feature{display:flex;align-items:center;gap:16px;padding:14px 16px;border-radius:16px;background:var(--surface);
+    border:1px solid var(--hairline,#E3E5E3);box-shadow:var(--shadow);margin-bottom:22px}
+  .feature .ftext{min-width:0}
+  .label-row{display:flex;align-items:center;gap:6px;margin-bottom:4px}
+  .live-dot{width:6px;height:6px;border-radius:50%;background:var(--live)}
+  .feature .fname{font-size:21px;font-weight:600;letter-spacing:-.3px;margin:0}
+  .feature .fmeta{font-size:12.5px;color:var(--muted);margin-top:2px}
+  .feature .grow{flex:1}
+  .fstat{text-align:right;padding:0 14px;border-left:1px solid var(--border)}
+  .fstat b{display:block;font-size:15px;font-weight:550}
+  .fstat span{font-size:10px;color:var(--faint);text-transform:uppercase;letter-spacing:.6px}
+  .playbtn{width:52px;height:52px;border-radius:50%;border:0;background:var(--accent);color:var(--on-accent);
+    display:grid;place-items:center;flex:none}
+  .playbtn .ic{width:20px;height:20px}
+
+  /* columns */
+  .cols{display:grid;grid-template-columns:1fr 340px;gap:20px;min-height:0;flex:1}
+  .col-main{display:flex;flex-direction:column;gap:20px;min-height:0;overflow:hidden}
+  .col-side{display:flex;flex-direction:column;gap:14px;min-height:0;overflow:hidden}
+  .sechead{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:9px}
+  .sechead h2{font-size:15.5px;font-weight:600;margin:0;letter-spacing:-.2px}
+  .sechead .hint{font-size:11px;color:var(--faint)}
+  .chips{display:flex;flex-wrap:wrap;gap:7px}
+  .chip{height:29px;padding:0 12px;border-radius:999px;border:1px solid var(--hairline,#E3E5E3);background:var(--surface);
+    display:inline-flex;align-items:center;font-size:12px;color:var(--text)}
+  .chip.on{background:var(--raised);border-color:transparent;font-weight:600}
+
+  /* rows */
+  .list{border-radius:14px;background:var(--surface);border:1px solid var(--hairline,#E3E5E3);overflow:hidden}
+  .row{display:flex;align-items:center;gap:11px;padding:0 12px;height:54px;min-height:54px}
+  .row+.row{border-top:1px solid var(--border)}
+  .row .rowtext{min-width:0;flex:1}
+  .row .name{font-size:13.5px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .row .meta{font-size:11.5px;color:var(--muted);margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .row .plays{font-size:11.5px;color:var(--faint);min-width:46px;text-align:right}
+  .rowplay{width:28px;height:28px;border-radius:50%;border:0;background:transparent;color:var(--faint);display:grid;place-items:center;flex:none}
+  .row.active{background:color-mix(in srgb,var(--accent) 7%,var(--surface))}
+  .row.active .name{color:var(--text)}
+  .rowplay.solid{background:var(--raised);color:var(--text)}
+  .bars{display:flex;align-items:flex-end;gap:2px;height:11px}
+  .bars i{width:2.5px;border-radius:1px;background:var(--live);display:block}
+  .bars i:nth-child(1){height:6px}.bars i:nth-child(2){height:11px}.bars i:nth-child(3){height:8px}
+
+  /* cards */
+  .card{border-radius:14px;background:var(--surface);border:1px solid var(--hairline,#E3E5E3);box-shadow:var(--shadow)}
+  .card.pad{padding:13px 14px}
+  .card .cardhead{display:flex;align-items:center;justify-content:space-between;padding:12px 14px 8px}
+  .card .cardhead h2{font-size:13.5px;font-weight:600;margin:0}
+  .crow{display:flex;align-items:center;gap:10px;height:38px;padding:0 14px;font-size:12.5px}
+  .crow .n{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .crow .c{font-size:11px;color:var(--faint)}
+  .linkrow{display:flex;align-items:center;gap:8px;height:40px;padding:0 14px;font-size:12.5px;border-top:1px solid var(--border)}
+  .linkrow .n{flex:1}
+  .linkrow .c{font-size:11px;color:var(--faint)}
+  .danger{color:var(--live-ink)}
+
+  /* search field */
+  .field{display:flex;align-items:center;gap:8px;height:34px;padding:0 10px;border-radius:9px;
+    background:var(--raised);color:var(--faint);font-size:12.5px}
+  .field .ic{width:15px;height:15px}
+
+  /* table */
+  .table{flex:1;min-height:0;display:flex;flex-direction:column;border-radius:14px;background:var(--surface);
+    border:1px solid var(--hairline,#E3E5E3);overflow:hidden}
+  .thead,.trow{display:grid;grid-template-columns:34px 44px 1fr 90px 34px 40px;align-items:center;gap:12px;padding:0 14px}
+  .thead{height:32px;font-size:10px;letter-spacing:.7px;text-transform:uppercase;color:var(--faint);border-bottom:1px solid var(--border)}
+  .thead .r{text-align:right}
+  .trow{height:56px;border-bottom:1px solid var(--border);min-height:56px}
+  .trow:last-child{border-bottom:0}
+  .trow .idx{font-size:11px;color:var(--faint)}
+  .trow .name{font-size:13.5px;font-weight:500}
+  .trow .meta{font-size:11.5px;color:var(--muted);margin-top:1px}
+  .trow .plays{font-size:11.5px;color:var(--faint);text-align:right}
+  .tfoot{height:34px;display:flex;align-items:center;justify-content:center;font-size:11px;color:var(--faint);border-top:1px solid var(--border)}
+
+  /* toggle */
+  .sw{width:38px;height:22px;border-radius:999px;background:var(--raised);position:relative;flex:none;border:1px solid var(--border)}
+  .sw i{position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.2)}
+  .sw.on{background:var(--accent);border-color:var(--accent)}
+  .sw.on i{left:auto;right:2px}
+  .seg{display:flex;padding:2px;gap:2px;border-radius:8px;background:var(--raised)}
+  .seg span{font-size:11px;padding:4px 10px;border-radius:6px;color:var(--faint)}
+  .seg span.on{background:var(--surface);color:var(--text);font-weight:600;box-shadow:var(--shadow)}
+  .setrow{display:flex;align-items:center;gap:12px;min-height:52px;padding:6px 14px}
+  .setrow+.setrow{border-top:1px solid var(--border)}
+  .setrow .t{flex:1;min-width:0}
+  .setrow .t b{display:block;font-size:13px;font-weight:500}
+  .setrow .t span{font-size:11.5px;color:var(--muted)}
+  .setgroup{margin-bottom:14px}
+  .setgroup>.cap{font-size:10px;letter-spacing:1px;text-transform:uppercase;color:var(--faint);padding:0 4px 7px}
+  .swatches{display:flex;gap:7px}
+  .swatches i{width:20px;height:20px;border-radius:50%;display:block;position:relative}
+  .swatches i.on{box-shadow:0 0 0 2px var(--paper),0 0 0 3.5px var(--text)}
+
+  /* ---------- player bar ---------- */
+  .player{grid-row:2/3;grid-column:1/3;display:flex;align-items:center;gap:16px;padding:0 18px;
+    background:var(--surface);border-top:1px solid var(--border)}
+  .player .art{width:50px;height:50px;border-radius:6px;font-size:12px}
+  .ptext{width:210px;min-width:0}
+  .ptext b{display:block;font-size:13px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .ptext span{font-size:11px;color:var(--muted);display:flex;align-items:center;gap:5px;margin-top:2px}
+  .pcent{flex:1;display:flex;flex-direction:column;align-items:center;gap:5px}
+  .pctrl{display:flex;align-items:center;gap:18px}
+  .pctrl button{border:0;background:transparent;color:var(--muted);display:grid;place-items:center}
+  .pctrl .main{width:38px;height:38px;border-radius:50%;background:var(--accent);color:var(--on-accent)}
+  .pmeta{display:flex;align-items:center;gap:10px;font-size:10.5px;color:var(--faint)}
+  .pright{display:flex;align-items:center;gap:8px;width:300px;justify-content:flex-end}
+  .pbtn{display:inline-flex;align-items:center;gap:6px;height:28px;padding:0 9px;border-radius:8px;border:1px solid var(--border);
+    background:transparent;color:var(--muted);font-size:11px;font-family:inherit}
+  .vol{display:flex;align-items:center;gap:7px;color:var(--faint)}
+  .vol .track{width:76px;height:3px;border-radius:2px;background:var(--raised);position:relative}
+  .vol .track i{position:absolute;left:0;top:0;bottom:0;width:62%;background:var(--muted);border-radius:2px}
+  .wall{display:flex;align-items:center;gap:8px;justify-content:center;font-size:11.5px;color:var(--faint);height:100%}
+
+  /* ---------- now playing panel ---------- */
+  .panel{width:352px;flex:none;border-left:1px solid var(--border);background:var(--sidebar);display:none;
+    flex-direction:column;padding:16px 18px;gap:12px;min-height:0}
+  body.panel-open .panel{display:flex}
+  .panel .ph{display:flex;align-items:center;justify-content:space-between}
+  .panel .bigart{width:100%;aspect-ratio:1/1;border-radius:8px;display:grid;place-items:center;color:#fff;
+    font-size:34px;font-weight:700;letter-spacing:1px;position:relative}
+  .panel .nm{font-size:20px;font-weight:600;letter-spacing:-.3px;margin:4px 0 0}
+  .panel .tg{font-size:12px;color:var(--muted)}
+  .scale{height:20px;position:relative;margin:6px 2px 2px;
+    background:repeating-linear-gradient(90deg,var(--border) 0 1px,transparent 1px 9px) bottom/100% 7px no-repeat}
+  .scale:after{content:"";position:absolute;left:42%;bottom:0;width:2px;height:16px;background:var(--accent);border-radius:1px}
+  .status{display:flex;align-items:center;justify-content:space-between;font-size:11.5px;color:var(--muted)}
+  .status .l{display:flex;align-items:center;gap:6px;color:var(--live-ink);font-weight:600;letter-spacing:.4px}
+  .pcontrols{display:flex;align-items:center;justify-content:space-between;padding:2px 4px}
+  .pcontrols button{border:0;background:transparent;color:var(--text);display:grid;place-items:center}
+  .pcontrols .play{width:52px;height:52px;border-radius:50%;background:var(--accent);color:var(--on-accent)}
+  .sleepchips{display:flex;gap:6px}
+  .sleepchips span{flex:1;text-align:center;height:27px;line-height:27px;border-radius:7px;background:var(--raised);font-size:11px;color:var(--text)}
+  .facts{border-radius:12px;background:var(--surface);border:1px solid var(--hairline,#E3E5E3);padding:2px 12px}
+  .fact{display:flex;justify-content:space-between;gap:12px;height:32px;align-items:center;font-size:11.5px;border-bottom:1px solid var(--border)}
+  .fact:last-child{border-bottom:0}
+  .fact span{color:var(--muted)}
+  .fact b{font-weight:500}
+  .panel .foot{margin-top:auto}
+
+  /* ---------- overlays ---------- */
+  .scrim{position:absolute;inset:0;background:var(--scrim);display:none;z-index:5}
+  body.palette .scrim.pal,body.dialog .scrim.dlg{display:block}
+  .palette{position:absolute;left:50%;top:88px;transform:translateX(-50%);width:620px;z-index:6;
+    border-radius:15px;background:var(--surface);box-shadow:var(--big-shadow);border:1px solid var(--hairline,#E3E5E3);
+    overflow:hidden;display:none}
+  body.palette .palette{display:block}
+  .pinput{display:flex;align-items:center;gap:10px;height:52px;padding:0 16px;border-bottom:1px solid var(--border)}
+  .pinput .q{flex:1;font-size:15.5px}
+  .pinput .q em{color:var(--faint);font-style:normal}
+  .pres{border-radius:0;border:0;background:transparent;box-shadow:none}
+  .pres .row{height:50px;min-height:50px}
+  .pres .row.sel{background:var(--hover)}
+  .pres .row.sel:before{content:"";width:3px;height:24px;border-radius:2px;background:var(--accent);margin-left:-8px;margin-right:5px}
+  .pfoot{display:flex;align-items:center;gap:14px;height:34px;padding:0 14px;border-top:1px solid var(--border);
+    font-size:10.5px;color:var(--faint)}
+  .pfoot kbd{font-family:inherit;border:1px solid var(--border);border-radius:4px;padding:1px 4px;background:var(--raised);color:var(--muted)}
+  .dialog{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:470px;z-index:6;
+    border-radius:16px;background:var(--surface);box-shadow:var(--big-shadow);border:1px solid var(--hairline,#E3E5E3);
+    padding:20px 20px 16px;display:none}
+  body.dialog .dialog{display:block}
+  .dialog h3{margin:0 0 4px;font-size:17px;font-weight:600;letter-spacing:-.2px}
+  .dialog p{margin:0 0 16px;font-size:12.5px;color:var(--muted);line-height:1.45}
+  .dialog label{display:block;font-size:10.5px;letter-spacing:.8px;text-transform:uppercase;color:var(--faint);margin:0 0 5px}
+  .input{height:36px;border-radius:9px;border:1px solid var(--border);background:var(--paper);
+    display:flex;align-items:center;padding:0 11px;font-size:13px;color:var(--muted);margin-bottom:12px}
+  .input.filled{color:var(--text)}
+  .dialog .actions{display:flex;justify-content:flex-end;gap:8px;margin-top:16px}
+  .hintline{font-size:11px;color:var(--faint);margin-top:8px}
+  .empty{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;color:var(--muted)}
+  .empty .well{width:64px;height:64px;border-radius:50%;background:var(--raised);display:grid;place-items:center;color:var(--faint)}
+  .empty b{font-size:16px;color:var(--text);font-weight:600}
+  .empty span{font-size:12.5px;max-width:300px;text-align:center;line-height:1.5}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-content:start}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13L19 12z"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><rect x="7" y="5" width="3.6" height="14" rx="1"/><rect x="13.4" y="5" width="3.6" height="14" rx="1"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 5.6a5.4 5.4 0 0 0-7.7 0L12 6.7l-1.1-1.1a5.4 5.4 0 1 0-7.7 7.7L12 21.2l8.8-7.9a5.4 5.4 0 0 0 0-7.7z"/></symbol>
+  <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M16 8l-2.6 5.4L8 16l2.6-5.4z"/></symbol>
+  <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6.5 4.5h11v15l-5.5-4-5.5 4z"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v8.5h-5.5V14h-5v5.5H4z"/></symbol>
+  <symbol id="i-settings" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2.2"/><circle cx="10" cy="17" r="2.2"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 2.6 15.4 0 18M12 3c-2.6 2.6-2.6 15.4 0 18"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 15V4M8 8l4-4 4 4M5 14v5h14v-5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-volume" viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 18V6L7.5 9.5z"/><path d="M15.5 9a4.5 4.5 0 0 1 0 6"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.6-5.9M20 4v5h-5"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.6v.4"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4.5h6V7M6.5 7l1 13h9l1-13"/></symbol>
+  <symbol id="i-history" viewBox="0 0 24 24"><path d="M3.5 12a8.5 8.5 0 1 0 2.6-6.1M3.5 5v4h4"/><path d="M12 8v4.5l3 1.8"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></symbol>
+</svg>
+
+<div id="stage">
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#4E7832" stroke-width="1.6" stroke-linecap="round">
+        <path d="M12 22V9"/><path d="M9 22h6"/><path d="M6.5 8.5a7.5 7.5 0 0 1 11 0" stroke="#A5CE84"/><path d="M4 5a11 11 0 0 1 16 0"/>
+      </svg>
+      <b>Radiyo</b>
+    </div>
+    <nav class="nav">
+      <a href="#discover" data-view="discover"><svg class="ic"><use href="#i-home"/></svg>Discover</a>
+      <a href="#browse" data-view="browse"><svg class="ic"><use href="#i-compass"/></svg>Browse</a>
+      <a href="#saved" data-view="saved"><svg class="ic"><use href="#i-bookmark"/></svg>Saved<span class="count mono">4</span></a>
+      <a href="#history" data-view="history"><svg class="ic"><use href="#i-history"/></svg>Recently played</a>
+      <a href="#settings" data-view="settings"><svg class="ic"><use href="#i-settings"/></svg>Settings</a>
+    </nav>
+    <div class="side-sep"></div>
+    <div class="side-head"><span class="eyebrow">Library</span><a href="#add">Add station</a></div>
+    <div class="mini"><div class="art" style="background:linear-gradient(145deg,#7A1F2B,#2A0B0F)">CV</div><div class="t"><b>Classic Vinyl HD</b><span>Jazz</span></div></div>
+    <div class="mini"><div class="art" style="background:linear-gradient(145deg,#3B2A55,#171024)">RC</div><div class="t"><b>Reggae Chill Café</b><span>Reggae</span></div></div>
+    <div class="mini"><div class="art" style="background:linear-gradient(145deg,#2C4A3A,#0F1F17)">KT</div><div class="t"><b>KT Radio 97.8</b><span>Talk · Kigali</span></div></div>
+    <div class="side-foot">
+      <div class="theme3"><span>System</span><span class="on">Light</span><span>Dark</span></div>
+      <div style="display:flex;justify-content:space-between;font-size:10.5px;color:var(--faint);padding:0 4px">
+        <span>Radiyo 1.0.0</span><span>Rust · GPUI</span>
+      </div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <div class="viewwrap">
+      <div class="topbar">
+        <div class="topsearch"><svg class="ic sm"><use href="#i-search"/></svg>Search stations, genres, countries<kbd>⌘K</kbd></div>
+        <div class="grow"></div>
+        <div class="pill"><span class="bars"><i></i><i></i><i></i></span>Live · Classic Vinyl HD</div>
+      </div>
+      <div class="view" id="view"></div>
+    </div>
+
+    <aside class="panel">
+      <div class="ph"><span class="eyebrow">Now playing</span><svg class="ic sm" style="color:var(--faint)"><use href="#i-x"/></svg></div>
+      <div class="bigart" style="background:linear-gradient(150deg,#24443A,#0E1A14 70%)">RN<span class="dot" style="position:absolute;right:12px;top:12px;width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.5)"></span></div>
+      <div>
+        <h2 class="nm">Radio Nómada</h2>
+        <div class="tg">Deep house &amp; downtempo · Lisbon</div>
+      </div>
+      <div class="scale"></div>
+      <div class="status"><div class="l"><span class="bars"><i></i><i></i><i></i></span>LIVE</div><span class="mono">MP3 · 192 kbps</span></div>
+      <div class="pcontrols">
+        <svg class="ic" style="color:var(--accent-ink)"><use href="#i-heart"/></svg>
+        <svg class="ic"><use href="#i-back"/></svg>
+        <button class="play"><svg class="ic fill"><use href="#i-pause"/></svg></button>
+        <svg class="ic" style="transform:rotate(180deg)"><use href="#i-back"/></svg>
+        <svg class="ic"><use href="#i-share"/></svg>
+      </div>
+      <div class="sleepchips"><span>15m</span><span>30m</span><span>45m</span><span>60m</span><span>Off</span></div>
+      <div class="facts">
+        <div class="fact"><span>Country</span><b>Portugal (PT)</b></div>
+        <div class="fact"><span>Codec</span><b>MP3</b></div>
+        <div class="fact"><span>Bitrate</span><b class="mono">192 kbps</b></div>
+        <div class="fact"><span>Votes</span><b class="mono">1,284</b></div>
+      </div>
+      <div class="foot"><div class="btn ghost" style="width:100%;justify-content:center">Open station page</div></div>
+    </aside>
+  </div>
+
+  <div class="player">
+    <div class="art" style="background:linear-gradient(145deg,#24443A,#0E1A14)">RN</div>
+    <div class="ptext">
+      <b>Radio Nómada</b>
+      <span><span class="bars"><i></i><i></i><i></i></span>Live · Deep house · Lisbon</span>
+    </div>
+    <div class="pcent">
+      <div class="pctrl">
+        <button><svg class="ic sm"><use href="#i-back"/></svg></button>
+        <button class="main"><svg class="ic fill"><use href="#i-pause"/></svg></button>
+        <button><svg class="ic sm" style="transform:rotate(180deg)"><use href="#i-back"/></svg></button>
+      </div>
+      <div class="pmeta"><span class="mono">MP3 · 192 kbps</span><span>·</span><span>Sleep timer off</span><span>·</span><span>Queue 24 stations</span></div>
+    </div>
+    <div class="pright">
+      <button class="pbtn"><svg class="ic sm"><use href="#i-heart"/></svg>Saved</button>
+      <button class="pbtn"><svg class="ic sm"><use href="#i-clock"/></svg>Sleep</button>
+      <span class="vol"><svg class="ic sm"><use href="#i-volume"/></svg><span class="track"><i></i></span></span>
+      <button class="pbtn"><svg class="ic sm"><use href="#i-info"/></svg>Details</button>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- ============ screens ============ -->
+<template id="t-discover">
+  <div class="page">
+    <div class="pagehead">
+      <div><h1>Radio, live.</h1><p>Live stations, tuned in — 40 picked by plays, refreshed 2 min ago</p></div>
+      <div class="head-actions">
+        <button class="btn ghost"><svg class="ic sm"><use href="#i-refresh"/></svg>Refresh</button>
+        <button class="btn"><svg class="ic sm"><use href="#i-plus"/></svg>Add station</button>
+      </div>
+    </div>
+    <div class="feature">
+      <div class="art lg" style="background:linear-gradient(145deg,#7A1F2B,#2A0B0F)">CV<span class="dot"></span></div>
+      <div class="ftext">
+        <div class="label-row"><span class="live-dot"></span><span class="eyebrow" style="color:var(--live-ink)">On air now</span></div>
+        <div class="fname">Classic Vinyl HD</div>
+        <div class="fmeta">Jazz · New York, United States</div>
+      </div>
+      <div class="grow"></div>
+      <div class="fstat"><b class="mono">24.6k</b><span>plays</span></div>
+      <div class="fstat"><b class="mono">128</b><span>kbps</span></div>
+      <div class="fstat"><b class="mono">MP3</b><span>codec</span></div>
+      <button class="playbtn"><svg class="ic fill"><use href="#i-pause"/></svg></button>
+    </div>
+    <div class="cols">
+      <div class="col-main">
+        <div>
+          <div class="sechead"><h2>Genres</h2><a class="link" href="#browse">See all</a></div>
+          <div class="chips">
+            <span class="chip">Jazz</span><span class="chip">Classical</span><span class="chip">Ambient</span>
+            <span class="chip">Electronic</span><span class="chip">Rock</span><span class="chip">Pop</span>
+            <span class="chip">Hip-hop</span><span class="chip">News</span><span class="chip">Chillout</span>
+          </div>
+        </div>
+        <div style="min-height:0">
+          <div class="sechead"><h2>Popular now</h2><span class="hint">By plays, mixed across genres</span></div>
+          <div class="list">
+            <div class="row active">
+              <div class="art" style="background:linear-gradient(145deg,#24443A,#0E1A14)">RN</div>
+              <div class="rowtext"><div class="name">Radio Nómada</div><div class="meta">Deep house · Lisbon</div></div>
+              <div class="plays mono">18.2k</div>
+              <button class="rowplay solid"><svg class="ic sm fill"><use href="#i-pause"/></svg></button>
+            </div>
+            <div class="row">
+              <div class="art" style="background:linear-gradient(145deg,#7A1F2B,#2A0B0F)">CV</div>
+              <div class="rowtext"><div class="name">Classic Vinyl HD</div><div class="meta">Jazz · New York</div></div>
+              <div class="plays mono">24.6k</div><button class="rowplay"><svg class="ic sm fill"><use href="#i-play"/></svg></button>
+            </div>
+            <div class="row">
+              <div class="art" style="background:linear-gradient(145deg,#3B2A55,#171024)">RC</div>
+              <div class="rowtext"><div class="name">Reggae Chill Café</div><div class="meta">Reggae · Canada</div></div>
+              <div class="plays mono">12.1k</div><button class="rowplay"><svg class="ic sm fill"><use href="#i-play"/></svg></button>
+            </div>
+            <div class="row">
+              <div class="art" style="background:linear-gradient(145deg,#6B4A1E,#241705)">CF</div>
+              <div class="rowtext"><div class="name">Christmas FM Non-stop!</div><div class="meta">Seasonal · Finland</div></div>
+              <div class="plays mono">9.8k</div><button class="rowplay"><svg class="ic sm fill"><use href="#i-play"/></svg></button>
+            </div>
+            <div class="row">
+              <div class="art" style="background:linear-gradient(145deg,#1F3B5C,#08131F)">FIP</div>
+              <div class="rowtext"><div class="name">FIP</div><div class="meta">Eclectic · France</div></div>
+              <div class="plays mono">8.4k</div><button class="rowplay"><svg class="ic sm fill"><use href="#i-play"/></svg></button>
+            </div>
+            <div class="row">
+              <div class="art" style="background:linear-gradient(145deg,#4A2C2C,#150B0B)">R6</div>
+              <div class="rowtext"><div class="name">BBC Radio 6 Music</div><div class="meta">Alternative · United Kingdom</div></div>
+              <div class="plays mono">7.9k</div><button class="rowplay"><svg class="ic sm fill"><use href="#i-play"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <aside class="col-side">
+        <div class="card" style="padding-bottom:8px">
+          <div class="cardhead"><h2>By country</h2><a class="link" href="#countries">All countries</a></div>
+          <div class="crow"><span class="n">United States</span><span class="c mono">13,178</span></div>
+          <div class="crow"><span class="n">Germany</span><span class="c mono">7,140</span></div>
+          <div class="crow"><span class="n">France</span><span class="c mono">3,115</span></div>
+          <div class="crow"><span class="n">United Kingdom</span><span class="c mono">2,004</span></div>
+          <div class="crow"><span class="n">Rwanda</span><span class="c mono">34</span></div>
+        </div>
+        <div class="card" style="padding-bottom:8px">
+          <div class="cardhead"><h2>Recently played</h2><a class="link" href="#history">History</a></div>
+          <div class="crow"><div class="art" style="width:22px;height:22px;border-radius:3px;font-size:7px;background:linear-gradient(145deg,#2C4A3A,#0F1F17)">KT</div><span class="n">KT Radio 97.8</span><span class="c">12m</span></div>
+          <div class="crow"><div class="art" style="width:22px;height:22px;border-radius:3px;font-size:7px;background:linear-gradient(145deg,#7A1F2B,#2A0B0F)">CV</div><span class="n">Classic Vinyl HD</span><span class="c">1h</span></div>
+          <div class="crow"><div class="art" style="width:22px;height:22px;border-radius:3px;font-size:7px;background:linear-gradient(145deg,#3B2A55,#171024)">RC</div><span class="n">Reggae Chill Café</span><span class="c">3h</span></div>
+        </div>
+        <div class="card pad" style="display:flex;gap:10px;align-items:center">
+          <svg class="ic" style="color:var(--accent-ink)"><use href="#i-globe"/></svg>
+          <div style="font-size:11.5px;color:var(--muted);line-height:1.45">Data from <b style="color:var(--text);font-weight:500">radio-browser</b>, a free public station directory.</div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</template>
+
+<template id="t-browse">
+  <div class="page">
+    <div class="pagehead">
+      <div><h1>Browse</h1><p>Find a station by mood or place</p></div>
+      <div class="head-actions"><button class="btn ghost"><svg class="ic sm"><use href="#i-refresh"/></svg>Refresh counts</button></div>
+    </div>
+    <div class="cols" style="grid-template-columns:1fr 1fr">
+      <div class="card" style="display:flex;flex-direction:column;overflow:hidden">
+        <div class="cardhead" style="padding:14px 16px 10px"><h2 style="font-size:15px">Genres</h2><span class="hint" style="font-size:11px;color:var(--faint)">8 curated tags</span></div>
+        <div style="flex:1">
+          <div class="crow" style="height:44px;font-size:13.5px"><span class="n">Jazz</span><span class="c mono">1,166</span><svg class="ic sm" style="color:var(--faint)"><use href="#i-chev"/></svg></div>
+          <div class="crow" style="height:44px;font-size:13.5px;border-top:1px solid var(--border)"><span class="n">Classical</span><span class="c mono">1,203</span><svg class="ic sm" style="color:var(--faint)"><use href="#i-chev"/></svg></div>
+          <div class="crow" style="height:44px;font-size:13.5px;border-top:1px solid var(--border)"><span class="n">Ambient</span><span class="c mono">390</span><svg class="ic sm" style="color:var(--faint)"><use href="#i-chev"/></svg></div>
+          <div class="crow" style="height:44px;font-size:13.5px;border-top:1px solid var(--border)"><span class="n">Electronic</span><span class="c mono">984</span><svg class="ic sm" style="color:var(--faint)"><use href="#i-chev"/></svg></div>
+          <div class="crow" style="height:44px;font-size:13.5px;border-top:1px solid var(--border)"><span class="n">Rock</span><span class="c mono">2,926</span><svg class="ic sm" style="color:var(--faint)"><use href="#i-chev"/></svg></div>
+          <div class="crow" style="height:44px;font-size:13.5px;border-top:1px solid var(--border)"><span class="n">Pop</span><span class="c mono">5,491</span><svg class="ic sm" style="color:var(--faint)"><use href="#i-chev"/></svg></div>
+          <div class="crow" style="height:44px;font-size:13.5px;border-top:1px solid var(--border)"><span class="n">Hip-hop</span><span class="c mono">240</span><svg class="ic sm" style="color:var(--faint)"><use href="#i-chev"/></svg></div>
+          <div class="crow" style="height:44px;font-size:13.5px;border-top:1px solid var(--border)"><span class="n">News</span><span class="c mono">2,881</span><svg class="ic sm" style="color:var(--faint)"><use href="#i-chev"/></svg></div>
+          <div class="crow" style="height:44px;font-size:13.5px;border-top:1px solid var(--border)"><span class="n">Chillout</span><span class="c mono">414</span><svg class="ic sm" style="color:var(--faint)"><use href="#i-chev"/></svg></div>
+          <div class="crow" style="height:44px;font-size:13.5px;border-top:1px solid var(--border)"><span class="n">Blues</span><span class="c mono">325</span><svg class="ic sm" style="color:var(--faint)"><use href="#i-chev"/></svg></div>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:14px;min-height:0">
+        <div class="card" style="display:flex;flex-direction:column;overflow:hidden">
+          <div class="cardhead" style="padding:14px 16px 8px"><h2 style="font-size:15px">Countries</h2><a class="link" href="#countries">All 240</a></div>
+          <div style="padding:0 16px 10px"><div class="field"><svg class="ic sm"><use href="#i-search"/></svg>Search countries</div></div>
+          <div class="crow" style="height:38px"><span class="n">United States</span><span class="c mono">13,178</span><svg class="ic sm" style="color:var(--faint)"><use href="#i-chev"/></svg></div>
+          <div class="crow" style="height:38px;border-top:1px solid var(--border)"><span class="n">Germany</span><span class="c mono">7,140</span><svg class="ic sm" style="color:var(--faint)"><use href="#i-chev"/></svg></div>
+          <div class="crow" style="height:38px;border-top:1px solid var(--border)"><span class="n">France</span><span class="c mono">3,115</span><svg class="ic sm" style="color:var(--faint)"><use href="#i-chev"/></svg></div>
+          <div class="crow" style="height:38px;border-top:1px solid var(--border)"><span class="n">United Kingdom</span><span class="c mono">2,004</span><svg class="ic sm" style="color:var(--faint)"><use href="#i-chev"/></svg></div>
+          <div class="crow" style="height:38px;border-top:1px solid var(--border)"><span class="n">Brazil</span><span class="c mono">690</span><svg class="ic sm" style="color:var(--faint)"><use href="#i-chev"/></svg></div>
+          <div class="crow" style="height:38px;border-top:1px solid var(--border)"><span class="n">Rwanda</span><span class="c mono">34</span><svg class="ic sm" style="color:var(--faint)"><use href="#i-chev"/></svg></div>
+          <div class="crow" style="height:38px;border-top:1px solid var(--border)"><span class="n">Japan</span><span class="c mono">842</span><svg class="ic sm" style="color:var(--faint)"><use href="#i-chev"/></svg></div>
+        </div>
+        <div class="card pad">
+          <div class="eyebrow" style="margin-bottom:7px">Nearby</div>
+          <div style="font-size:12.5px;color:var(--muted);line-height:1.5">Stations that broadcast near you appear here once location is shared.</div>
+          <button class="btn ghost sm" style="margin-top:10px">Share my location</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>
+
+<template id="t-genre">
+  <div class="page">
+    <div class="pagehead">
+      <div>
+        <div class="backlink"><svg class="ic sm"><use href="#i-back"/></svg>Browse / Genres</div>
+        <h1>Jazz</h1><p>1,166 stations · sorted by plays</p>
+      </div>
+      <div class="head-actions">
+        <div class="seg"><span class="on">Most played</span><span>A–Z</span></div>
+        <button class="btn ghost"><svg class="ic sm"><use href="#i-play"/></svg>Play all</button>
+      </div>
+    </div>
+    <div class="table">
+      <div class="thead"><span>#</span><span></span><span>Station</span><span class="r">Plays</span><span></span><span></span></div>
+      <div class="trow active">
+        <span class="idx mono">01</span>
+        <div class="art" style="background:linear-gradient(145deg,#24443A,#0E1A14)">RN</div>
+        <div><div class="name">Radio Nómada</div><div class="meta">Deep house · Lisbon, Portugal</div></div>
+        <div class="plays mono">18.2k</div>
+        <svg class="ic sm" style="color:var(--accent-ink)"><use href="#i-heart"/></svg>
+        <button class="rowplay solid"><svg class="ic sm fill"><use href="#i-pause"/></svg></button>
+      </div>
+      <div class="trow">
+        <span class="idx mono">02</span>
+        <div class="art" style="background:linear-gradient(145deg,#7A1F2B,#2A0B0F)">CV</div>
+        <div><div class="name">Classic Vinyl HD</div><div class="meta">Jazz · New York, United States</div></div>
+        <div class="plays mono">24.6k</div>
+        <svg class="ic sm" style="color:var(--faint)"><use href="#i-heart"/></svg>
+        <button class="rowplay"><svg class="ic sm fill"><use href="#i-play"/></svg></button>
+      </div>
+      <div class="trow">
+        <span class="idx mono">03</span>
+        <div class="art" style="background:linear-gradient(145deg,#1F3B5C,#08131F)">FJ</div>
+        <div><div class="name">France Jazz</div><div class="meta">Jazz · Paris, France</div></div>
+        <div class="plays mono">11.4k</div>
+        <svg class="ic sm" style="color:var(--faint)"><use href="#i-heart"/></svg>
+        <button class="rowplay"><svg class="ic sm fill"><use href="#i-play"/></svg></button>
+      </div>
+      <div class="trow">
+        <span class="idx mono">04</span>
+        <div class="art" style="background:linear-gradient(145deg,#4A3B1E,#171004)">SJ</div>
+        <div><div class="name">Smooth Jazz Radio</div><div class="meta">Smooth jazz · Chicago, United States</div></div>
+        <div class="plays mono">10.9k</div>
+        <svg class="ic sm" style="color:var(--faint)"><use href="#i-heart"/></svg>
+        <button class="rowplay"><svg class="ic sm fill"><use href="#i-play"/></svg></button>
+      </div>
+      <div class="trow">
+        <span class="idx mono">05</span>
+        <div class="art" style="background:linear-gradient(145deg,#2C4A3A,#0F1F17)">KJ</div>
+        <div><div class="name">Kigali Jazz Lounge</div><div class="meta">Jazz · Kigali, Rwanda</div></div>
+        <div class="plays mono">9.2k</div>
+        <svg class="ic sm" style="color:var(--faint)"><use href="#i-heart"/></svg>
+        <button class="rowplay"><svg class="ic sm fill"><use href="#i-play"/></svg></button>
+      </div>
+      <div class="trow">
+        <span class="idx mono">06</span>
+        <div class="art" style="background:linear-gradient(145deg,#3B2A55,#171024)">LA</div>
+        <div><div class="name">Jazz24</div><div class="meta">Jazz · Seattle, United States</div></div>
+        <div class="plays mono">8.8k</div>
+        <svg class="ic sm" style="color:var(--faint)"><use href="#i-heart"/></svg>
+        <button class="rowplay"><svg class="ic sm fill"><use href="#i-play"/></svg></button>
+      </div>
+      <div class="trow">
+        <span class="idx mono">07</span>
+        <div class="art" style="background:linear-gradient(145deg,#5C3B1E,#1F1205)">BR</div>
+        <div><div class="name">Bossa Nova Brasil</div><div class="meta">Bossa nova · Rio de Janeiro, Brazil</div></div>
+        <div class="plays mono">8.1k</div>
+        <svg class="ic sm" style="color:var(--faint)"><use href="#i-heart"/></svg>
+        <button class="rowplay"><svg class="ic sm fill"><use href="#i-play"/></svg></button>
+      </div>
+      <div class="trow">
+        <span class="idx mono">08</span>
+        <div class="art" style="background:linear-gradient(145deg,#2B2B2B,#0B0B0B)">TS</div>
+        <div><div class="name">The Jazz Groove</div><div class="meta">Jazz · San Francisco, United States</div></div>
+        <div class="plays mono">7.6k</div>
+        <svg class="ic sm" style="color:var(--faint)"><use href="#i-heart"/></svg>
+        <button class="rowplay"><svg class="ic sm fill"><use href="#i-play"/></svg></button>
+      </div>
+      <div class="trow">
+        <span class="idx mono">09</span>
+        <div class="art" style="background:linear-gradient(145deg,#1E3A2C,#08150E)">WB</div>
+        <div><div class="name">WBGO Jazz 88.3</div><div class="meta">Jazz · Newark, United States</div></div>
+        <div class="plays mono">7.2k</div>
+        <svg class="ic sm" style="color:var(--faint)"><use href="#i-heart"/></svg>
+        <button class="rowplay"><svg class="ic sm fill"><use href="#i-play"/></svg></button>
+      </div>
+      <div class="trow">
+        <span class="idx mono">10</span>
+        <div class="art" style="background:linear-gradient(145deg,#43301C,#140D05)">SJ</div>
+        <div><div class="name">Smooth Jazz Florida</div><div class="meta">Smooth jazz · Miami, United States</div></div>
+        <div class="plays mono">6.9k</div>
+        <svg class="ic sm" style="color:var(--faint)"><use href="#i-heart"/></svg>
+        <button class="rowplay"><svg class="ic sm fill"><use href="#i-play"/></svg></button>
+      </div>
+      <div class="tfoot" style="margin-top:auto">Showing 10 of 1,166 · scroll for more</div>
+    </div>
+  </div>
+</template>
+
+<template id="t-countries">
+  <div class="page">
+    <div class="pagehead">
+      <div><h1>Countries</h1><p>240 countries with playable stations</p></div>
+      <div class="head-actions"><div class="field" style="width:240px;background:var(--surface);border:1px solid var(--border)"><svg class="ic sm"><use href="#i-search"/></svg>Search countries</div></div>
+    </div>
+    <div class="table">
+      <div class="thead" style="grid-template-columns:1fr 120px 40px"><span>Country</span><span class="r">Stations</span><span></span></div>
+      <div class="trow" style="grid-template-columns:1fr 120px 40px"><div><div class="name">United States</div><div class="meta">North America</div></div><div class="plays mono">13,178</div><svg class="ic sm" style="color:var(--faint)"><use href="#i-chev"/></svg></div>
+      <div class="trow" style="grid-template-columns:1fr 120px 40px"><div><div class="name">Germany</div><div class="meta">Europe</div></div><div class="plays mono">7,140</div><svg class="ic sm" style="color:var(--faint)"><use href="#i-chev"/></svg></div>
+      <div class="trow" style="grid-template-columns:1fr 120px 40px"><div><div class="name">France</div><div class="meta">Europe</div></div><div class="plays mono">3,115</div><svg class="ic sm" style="color:var(--faint)"><use href="#i-chev"/></svg></div>
+      <div class="trow" style="grid-template-columns:1fr 120px 40px"><div><div class="name">United Kingdom</div><div class="meta">Europe</div></div><div class="plays mono">2,004</div><svg class="ic sm" style="color:var(--faint)"><use href="#i-chev"/></svg></div>
+      <div class="trow" style="grid-template-columns:1fr 120px 40px"><div><div class="name">Brazil</div><div class="meta">South America</div></div><div class="plays mono">690</div><svg class="ic sm" style="color:var(--faint)"><use href="#i-chev"/></svg></div>
+      <div class="trow" style="grid-template-columns:1fr 120px 40px"><div><div class="name">Japan</div><div class="meta">Asia</div></div><div class="plays mono">842</div><svg class="ic sm" style="color:var(--faint)"><use href="#i-chev"/></svg></div>
+      <div class="trow" style="grid-template-columns:1fr 120px 40px"><div><div class="name">Nigeria</div><div class="meta">Africa</div></div><div class="plays mono">488</div><svg class="ic sm" style="color:var(--faint)"><use href="#i-chev"/></svg></div>
+      <div class="trow" style="grid-template-columns:1fr 120px 40px"><div><div class="name">India</div><div class="meta">Asia</div></div><div class="plays mono">402</div><svg class="ic sm" style="color:var(--faint)"><use href="#i-chev"/></svg></div>
+      <div class="trow" style="grid-template-columns:1fr 120px 40px"><div><div class="name">Mexico</div><div class="meta">North America</div></div><div class="plays mono">388</div><svg class="ic sm" style="color:var(--faint)"><use href="#i-chev"/></svg></div>
+      <div class="trow" style="grid-template-columns:1fr 120px 40px"><div><div class="name">Rwanda</div><div class="meta">Africa</div></div><div class="plays mono">34</div><svg class="ic sm" style="color:var(--faint)"><use href="#i-chev"/></svg></div>
+      <div class="tfoot">10 of 240 countries · A–Z</div>
+    </div>
+  </div>
+</template>
+
+<template id="t-saved">
+  <div class="page">
+    <div class="pagehead">
+      <div><h1>Saved</h1><p>4 stations, kept for later</p></div>
+      <div class="head-actions"><button class="btn ghost"><svg class="ic sm"><use href="#i-plus"/></svg>Add station</button></div>
+    </div>
+    <div class="cols" style="grid-template-columns:1fr 340px">
+      <div class="list" style="align-self:start">
+        <div class="row">
+          <div class="art" style="background:linear-gradient(145deg,#7A1F2B,#2A0B0F)">CV</div>
+          <div class="rowtext"><div class="name">Classic Vinyl HD</div><div class="meta">Jazz · New York</div></div>
+          <div class="plays mono">24.6k</div>
+          <svg class="ic sm" style="color:var(--accent-ink)"><use href="#i-heart"/></svg>
+          <button class="rowplay"><svg class="ic sm fill"><use href="#i-play"/></svg></button>
+        </div>
+        <div class="row">
+          <div class="art" style="background:linear-gradient(145deg,#3B2A55,#171024)">RC</div>
+          <div class="rowtext"><div class="name">Reggae Chill Café</div><div class="meta">Reggae · Canada</div></div>
+          <div class="plays mono">12.1k</div>
+          <svg class="ic sm" style="color:var(--accent-ink)"><use href="#i-heart"/></svg>
+          <button class="rowplay"><svg class="ic sm fill"><use href="#i-play"/></svg></button>
+        </div>
+        <div class="row">
+          <div class="art" style="background:linear-gradient(145deg,#2C4A3A,#0F1F17)">KT</div>
+          <div class="rowtext"><div class="name">KT Radio 97.8</div><div class="meta">Talk · Kigali, Rwanda</div></div>
+          <div class="plays mono">2.3k</div>
+          <svg class="ic sm" style="color:var(--accent-ink)"><use href="#i-heart"/></svg>
+          <button class="rowplay"><svg class="ic sm fill"><use href="#i-play"/></svg></button>
+        </div>
+        <div class="row">
+          <div class="art" style="background:linear-gradient(145deg,#1F3B5C,#08131F)">FIP</div>
+          <div class="rowtext"><div class="name">FIP</div><div class="meta">Eclectic · France</div></div>
+          <div class="plays mono">8.4k</div>
+          <svg class="ic sm" style="color:var(--accent-ink)"><use href="#i-heart"/></svg>
+          <button class="rowplay"><svg class="ic sm fill"><use href="#i-play"/></svg></button>
+        </div>
+      </div>
+      <aside class="col-side">
+        <div class="card pad">
+          <div class="eyebrow" style="margin-bottom:6px">Own stream</div>
+          <div style="font-size:12.5px;color:var(--muted);line-height:1.5;margin-bottom:10px">Add a station from a direct stream URL. Radiyo checks it before it lands in Saved.</div>
+          <button class="btn" style="width:100%;justify-content:center"><svg class="ic sm"><use href="#i-plus"/></svg>Add a station by URL</button>
+        </div>
+        <div class="card" style="padding-bottom:6px">
+          <div class="cardhead"><h2>Library</h2></div>
+          <div class="linkrow" style="border-top:0"><svg class="ic sm" style="color:var(--faint)"><use href="#i-history"/></svg><span class="n">Recently played</span><span class="c mono">12</span><svg class="ic sm" style="color:var(--faint)"><use href="#i-chev"/></svg></div>
+          <div class="linkrow"><svg class="ic sm" style="color:var(--faint)"><use href="#i-bookmark"/></svg><span class="n">Saved stations</span><span class="c mono">4</span><svg class="ic sm" style="color:var(--faint)"><use href="#i-chev"/></svg></div>
+          <div class="linkrow"><svg class="ic sm" style="color:var(--faint)"><use href="#i-trash"/></svg><span class="n danger">Clear listening history</span></div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</template>
+
+<template id="t-settings">
+  <div class="page">
+    <div class="pagehead"><div><h1>Settings</h1><p>Playback, look and library</p></div>
+      <div class="head-actions"><span class="pill">Saved on this computer</span></div></div>
+    <div class="grid2" style="grid-template-columns:1fr 1fr;overflow:hidden">
+      <div>
+        <div class="setgroup"><div class="cap">Playback</div>
+          <div class="card">
+            <div class="setrow"><div class="t"><b>Background playback</b><span>Keep the stream running when the window is in the background</span></div><span class="sw on"><i></i></span></div>
+            <div class="setrow"><div class="t"><b>Resume last station</b><span>Load what you were listening to, paused, on launch</span></div><span class="sw"><i></i></span></div>
+            <div class="setrow"><div class="t"><b>Sleep timer default</b></div><span style="font-size:11.5px;color:var(--faint)">30 min</span><svg class="ic sm" style="color:var(--faint)"><use href="#i-chev"/></svg></div>
+            <div class="setrow"><div class="t"><b>Volume on launch</b><span>Remember the last volume level</span></div><span class="sw on"><i></i></span></div>
+          </div>
+        </div>
+        <div class="setgroup"><div class="cap">Appearance</div>
+          <div class="card">
+            <div class="setrow"><div class="t"><b>Theme</b></div><div class="seg"><span>System</span><span class="on">Light</span><span>Dark</span></div></div>
+            <div class="setrow"><div class="t"><b>Accent</b><span>Play buttons, links and the active row</span></div>
+              <div class="swatches">
+                <i style="background:#4E7832" class="on"></i><i style="background:#C9F45A"></i><i style="background:#5EEAD4"></i>
+                <i style="background:#7DD3FC"></i><i style="background:#C4B5FD"></i><i style="background:#FCD34D"></i><i style="background:#FDA4AF"></i>
+              </div></div>
+            <div class="setrow"><div class="t"><b>Animated meter</b><span>Moving bars while a stream plays</span></div><span class="sw on"><i></i></span></div>
+            <div class="setrow"><div class="t"><b>Compact rows</b><span>Show 12 stations instead of 9</span></div><span class="sw"><i></i></span></div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="setgroup"><div class="cap">Library</div>
+          <div class="card">
+            <div class="setrow"><div class="t"><b>Recently played</b><span>12 stations in history</span></div><a class="link" href="#history">Open</a><svg class="ic sm" style="color:var(--faint)"><use href="#i-chev"/></svg></div>
+            <div class="setrow"><div class="t"><b>Saved stations</b><span>4 stations kept</span></div><a class="link" href="#saved">Open</a><svg class="ic sm" style="color:var(--faint)"><use href="#i-chev"/></svg></div>
+            <div class="setrow"><div class="t"><b>Clear listening history</b></div><span style="font-size:11.5px;color:var(--live-ink)">Clear</span></div>
+            <div class="setrow"><div class="t"><b>Clear saved stations</b></div><span style="font-size:11.5px;color:var(--live-ink)">Clear</span></div>
+          </div>
+        </div>
+        <div class="setgroup"><div class="cap">About</div>
+          <div class="card">
+            <div class="setrow"><div class="t"><b>Station data</b><span>radio-browser.info — a free public directory</span></div><svg class="ic sm" style="color:var(--faint)"><use href="#i-share"/></svg></div>
+            <div class="setrow"><div class="t"><b>Version</b></div><span class="mono" style="font-size:11.5px;color:var(--faint)">1.0.0 · Rust + GPUI</span></div>
+            <div class="setrow"><div class="t"><b>Privacy policy</b></div><svg class="ic sm" style="color:var(--faint)"><use href="#i-chev"/></svg></div>
+            <div class="setrow"><div class="t"><b>Terms &amp; conditions</b></div><svg class="ic sm" style="color:var(--faint)"><use href="#i-chev"/></svg></div>
+            <div class="setrow"><div class="t"><b>Reset settings</b><span>Restores playback defaults and the sage accent</span></div></div>
+          </div>
+        </div>
+        <div style="font-size:11.5px;color:var(--faint);line-height:1.55;padding:0 4px">
+          Radiyo streams public radio endpoints. Favourites and history stay on this computer; playback history is never uploaded.
+        </div>
+      </div>
+    </div>
+  </div>
+</template>
+
+<template id="t-station">
+  <div class="page">
+    <div class="pagehead">
+      <div><div class="backlink"><svg class="ic sm"><use href="#i-back"/></svg>Now playing / Station</div><h1>Radio Nómada</h1><p>Deep house &amp; downtempo · Lisbon, Portugal</p></div>
+      <div class="head-actions">
+        <button class="btn quiet"><svg class="ic sm"><use href="#i-share"/></svg>Share</button>
+        <button class="btn ghost"><svg class="ic sm"><use href="#i-globe"/></svg>Homepage</button>
+      </div>
+    </div>
+    <div class="cols" style="grid-template-columns:320px 1fr 300px">
+      <div>
+        <div style="width:100%;aspect-ratio:1/1;border-radius:8px;background:linear-gradient(150deg,#24443A,#0E1A14 70%);
+          display:grid;place-items:center;color:#fff;font-size:44px;font-weight:700;letter-spacing:1.5px;position:relative">RN
+          <span style="position:absolute;right:14px;top:14px;width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.55)"></span>
+        </div>
+        <div style="display:flex;align-items:center;gap:12px;margin-top:14px">
+          <button class="playbtn"><svg class="ic fill"><use href="#i-pause"/></svg></button>
+          <div style="flex:1">
+            <div style="display:flex;align-items:center;gap:6px;font-size:11px;color:var(--live-ink);font-weight:600;letter-spacing:.5px"><span class="bars"><i></i><i></i><i></i></span>LIVE</div>
+            <div style="font-size:11.5px;color:var(--muted);margin-top:2px">MP3 · 192 kbps · 1,284 votes</div>
+          </div>
+          <svg class="ic" style="color:var(--accent-ink)"><use href="#i-heart"/></svg>
+        </div>
+      </div>
+      <div>
+        <div class="card" style="padding:2px 14px;margin-bottom:16px">
+          <div class="fact" style="height:40px;font-size:12.5px"><span>Country</span><b>Portugal (PT)</b></div>
+          <div class="fact" style="height:40px;font-size:12.5px"><span>City</span><b>Lisbon</b></div>
+          <div class="fact" style="height:40px;font-size:12.5px"><span>Genre</span><b>Deep house</b></div>
+          <div class="fact" style="height:40px;font-size:12.5px"><span>Codec</span><b>MP3</b></div>
+          <div class="fact" style="height:40px;font-size:12.5px"><span>Bitrate</span><b class="mono">192 kbps</b></div>
+          <div class="fact" style="height:40px;font-size:12.5px"><span>Votes</span><b class="mono">1,284</b></div>
+        </div>
+        <div class="cap eyebrow" style="margin-bottom:7px">Tags</div>
+        <div class="chips" style="margin-bottom:16px">
+          <span class="chip">deep house</span><span class="chip">house</span><span class="chip">electronic</span>
+          <span class="chip">chill</span><span class="chip">portugal</span><span class="chip">late night</span>
+        </div>
+        <div class="card pad">
+          <div style="font-size:11.5px;color:var(--muted);line-height:1.55">Stream URL<br><span class="mono" style="color:var(--text)">https://stream.radionomada.pt/live.mp3</span></div>
+          <div style="display:flex;gap:8px;margin-top:10px"><button class="btn ghost sm">Copy URL</button><button class="btn ghost sm">Open in browser</button></div>
+        </div>
+      </div>
+      <aside class="col-side">
+        <div class="card">
+          <div class="cardhead"><h2>Up next</h2><span style="font-size:10.5px;color:var(--faint)">Queue</span></div>
+          <div class="crow"><span class="n" style="font-size:12.5px">Classic Vinyl HD</span><span class="c">Jazz</span></div>
+          <div class="crow" style="border-top:1px solid var(--border)"><span class="n" style="font-size:12.5px">FIP</span><span class="c">Eclectic</span></div>
+          <div class="crow" style="border-top:1px solid var(--border)"><span class="n" style="font-size:12.5px">Reggae Chill Café</span><span class="c">Reggae</span></div>
+          <div class="crow" style="border-top:1px solid var(--border)"><span class="n" style="font-size:12.5px">KT Radio 97.8</span><span class="c">Talk</span></div>
+        </div>
+        <div class="card pad">
+          <div class="eyebrow" style="margin-bottom:6px">Same genre</div>
+          <div class="chips"><span class="chip">Jazz</span><span class="chip">Chillout</span><span class="chip">Electronic</span></div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</template>
+
+<template id="t-history">
+  <div class="page">
+    <div class="pagehead">
+      <div><div class="backlink"><svg class="ic sm"><use href="#i-back"/></svg>Settings / Library</div><h1>Recently played</h1><p>12 stations · newest first · kept on this computer</p></div>
+      <div class="head-actions"><button class="btn quiet">Clear history</button></div>
+    </div>
+    <div class="table">
+      <div class="thead" style="grid-template-columns:1fr 140px 90px 40px"><span>Station</span><span class="r">Played</span><span class="r">Plays</span><span></span></div>
+      <div class="trow" style="grid-template-columns:1fr 140px 90px 40px">
+        <div style="display:flex;align-items:center;gap:11px"><div class="art" style="background:linear-gradient(145deg,#24443A,#0E1A14)">RN</div><div><div class="name">Radio Nómada</div><div class="meta">Deep house · Lisbon</div></div></div>
+        <div class="plays" style="text-align:right">Today, 09:41</div><div class="plays mono">18.2k</div>
+        <button class="rowplay"><svg class="ic sm fill"><use href="#i-play"/></svg></button>
+      </div>
+      <div class="trow" style="grid-template-columns:1fr 140px 90px 40px">
+        <div style="display:flex;align-items:center;gap:11px"><div class="art" style="background:linear-gradient(145deg,#2C4A3A,#0F1F17)">KT</div><div><div class="name">KT Radio 97.8</div><div class="meta">Talk · Kigali</div></div></div>
+        <div class="plays" style="text-align:right">Today, 08:12</div><div class="plays mono">2.3k</div>
+        <button class="rowplay"><svg class="ic sm fill"><use href="#i-play"/></svg></button>
+      </div>
+      <div class="trow" style="grid-template-columns:1fr 140px 90px 40px">
+        <div style="display:flex;align-items:center;gap:11px"><div class="art" style="background:linear-gradient(145deg,#7A1F2B,#2A0B0F)">CV</div><div><div class="name">Classic Vinyl HD</div><div class="meta">Jazz · New York</div></div></div>
+        <div class="plays" style="text-align:right">Yesterday</div><div class="plays mono">24.6k</div>
+        <button class="rowplay"><svg class="ic sm fill"><use href="#i-play"/></svg></button>
+      </div>
+      <div class="trow" style="grid-template-columns:1fr 140px 90px 40px">
+        <div style="display:flex;align-items:center;gap:11px"><div class="art" style="background:linear-gradient(145deg,#3B2A55,#171024)">RC</div><div><div class="name">Reggae Chill Café</div><div class="meta">Reggae · Canada</div></div></div>
+        <div class="plays" style="text-align:right">Yesterday</div><div class="plays mono">12.1k</div>
+        <button class="rowplay"><svg class="ic sm fill"><use href="#i-play"/></svg></button>
+      </div>
+      <div class="trow" style="grid-template-columns:1fr 140px 90px 40px">
+        <div style="display:flex;align-items:center;gap:11px"><div class="art" style="background:linear-gradient(145deg,#1F3B5C,#08131F)">FIP</div><div><div class="name">FIP</div><div class="meta">Eclectic · France</div></div></div>
+        <div class="plays" style="text-align:right">2 days ago</div><div class="plays mono">8.4k</div>
+        <button class="rowplay"><svg class="ic sm fill"><use href="#i-play"/></svg></button>
+      </div>
+      <div class="trow" style="grid-template-columns:1fr 140px 90px 40px">
+        <div style="display:flex;align-items:center;gap:11px"><div class="art" style="background:linear-gradient(145deg,#4A3B1E,#171004)">SJ</div><div><div class="name">Smooth Jazz Radio</div><div class="meta">Smooth jazz · Chicago</div></div></div>
+        <div class="plays" style="text-align:right">3 days ago</div><div class="plays mono">10.9k</div>
+        <button class="rowplay"><svg class="ic sm fill"><use href="#i-play"/></svg></button>
+      </div>
+      <div class="trow" style="grid-template-columns:1fr 140px 90px 40px">
+        <div style="display:flex;align-items:center;gap:11px"><div class="art" style="background:linear-gradient(145deg,#2B2B2B,#0B0B0B)">TS</div><div><div class="name">The Jazz Groove</div><div class="meta">Jazz · San Francisco</div></div></div>
+        <div class="plays" style="text-align:right">3 days ago</div><div class="plays mono">7.6k</div>
+        <button class="rowplay"><svg class="ic sm fill"><use href="#i-play"/></svg></button>
+      </div>
+      <div class="trow" style="grid-template-columns:1fr 140px 90px 40px">
+        <div style="display:flex;align-items:center;gap:11px"><div class="art" style="background:linear-gradient(145deg,#5C3B1E,#1F1205)">BR</div><div><div class="name">Bossa Nova Brasil</div><div class="meta">Bossa nova · Rio de Janeiro</div></div></div>
+        <div class="plays" style="text-align:right">4 days ago</div><div class="plays mono">8.1k</div>
+        <button class="rowplay"><svg class="ic sm fill"><use href="#i-play"/></svg></button>
+      </div>
+      <div class="tfoot" style="margin-top:auto">8 of 12 stations</div>
+    </div>
+  </div>
+</template>
+
+<!-- overlays -->
+<template id="t-palette"><div class="scrim pal" style="display:block"></div>
+<div class="palette" style="display:block">
+  <div class="pinput"><svg class="ic" style="color:var(--faint)"><use href="#i-search"/></svg><div class="q">jazz<em>|</em></div><kbd style="font-size:10px;color:var(--faint);border:1px solid var(--border);border-radius:4px;padding:1px 5px">esc</kbd></div>
+  <div class="pres">
+    <div class="row sel">
+      <div class="art" style="width:30px;height:30px;border-radius:4px;font-size:9px;background:linear-gradient(145deg,#7A1F2B,#2A0B0F)">CV</div>
+      <div class="rowtext"><div class="name">Classic Vinyl HD</div><div class="meta">Jazz · New York</div></div>
+      <span style="font-size:10.5px;color:var(--faint)"><span style="border:1px solid var(--border);border-radius:4px;padding:1px 4px">↵</span></span>
+    </div>
+    <div class="row">
+      <div class="art" style="width:30px;height:30px;border-radius:4px;font-size:9px;background:linear-gradient(145deg,#1F3B5C,#08131F)">FJ</div>
+      <div class="rowtext"><div class="name">France Jazz</div><div class="meta">Jazz · Paris</div></div>
+      <span style="font-size:10.5px;color:var(--faint)">11.4k</span>
+    </div>
+    <div class="row">
+      <div class="art" style="width:30px;height:30px;border-radius:4px;font-size:9px;background:linear-gradient(145deg,#2C4A3A,#0F1F17)">KJ</div>
+      <div class="rowtext"><div class="name">Kigali Jazz Lounge</div><div class="meta">Jazz · Kigali</div></div>
+      <span style="font-size:10.5px;color:var(--faint)">9.2k</span>
+    </div>
+    <div class="row">
+      <div class="art" style="width:30px;height:30px;border-radius:4px;font-size:9px;background:linear-gradient(145deg,#4A3B1E,#171004)">SJ</div>
+      <div class="rowtext"><div class="name">Smooth Jazz Radio</div><div class="meta">Smooth jazz · Chicago</div></div>
+      <span style="font-size:10.5px;color:var(--faint)">10.9k</span>
+    </div>
+    <div class="row">
+      <div class="art" style="width:30px;height:30px;border-radius:4px;font-size:9px;background:linear-gradient(145deg,#3B2A55,#171024)">LA</div>
+      <div class="rowtext"><div class="name">Jazz24</div><div class="meta">Jazz · Seattle</div></div>
+      <span style="font-size:10.5px;color:var(--faint)">8.8k</span>
+    </div>
+    <div class="row">
+      <div class="art" style="width:30px;height:30px;border-radius:4px;font-size:9px;background:linear-gradient(145deg,#2B2B2B,#0B0B0B)">TS</div>
+      <div class="rowtext"><div class="name">The Jazz Groove</div><div class="meta">Jazz · San Francisco</div></div>
+      <span style="font-size:10.5px;color:var(--faint)">7.6k</span>
+    </div>
+  </div>
+  <div class="pfoot"><span><kbd>↑</kbd> <kbd>↓</kbd> to move</span><span><kbd>↵</kbd> to play</span><span><kbd>esc</kbd> to close</span><span style="margin-left:auto">Results from Radio Browser</span></div>
+</div></template>
+
+<template id="t-dialog"><div class="scrim dlg" style="display:block"></div>
+<div class="dialog" style="display:block">
+  <h3>Add a station</h3>
+  <p>Paste a direct stream URL (MP3 or OGG). Radiyo plays it once before saving, so a dead link never lands in Saved.</p>
+  <label>Stream URL</label>
+  <div class="input filled">https://stream.radionomada.pt/live.mp3</div>
+  <label>Station name</label>
+  <div class="input">Radio Nómada</div>
+  <div class="hintline">Found: MP3 · 192 kbps · responds in 240 ms</div>
+  <div class="actions"><button class="btn quiet">Cancel</button><button class="btn"><svg class="ic sm"><use href="#i-plus"/></svg>Add station</button></div>
+</div></template>
+
+<script>
+  const view = document.getElementById('view');
+  function apply(){
+    let h = (location.hash || '#discover').slice(1);
+    let [name, mod] = h.split('--');
+    document.body.classList.toggle('dark', mod === 'dark');
+    let extra = '';
+    if (name === 'playing') { name = 'discover'; document.body.classList.add('panel-open'); }
+    if (name === 'search') { name = 'browse'; extra = 't-palette'; }
+    if (name === 'add') { name = 'saved'; extra = 't-dialog'; }
+    const tpl = document.getElementById('t-' + name) || document.getElementById('t-discover');
+    view.innerHTML = tpl.innerHTML + (extra ? document.getElementById(extra).innerHTML : '');
+    document.querySelectorAll('.nav a').forEach(a => a.classList.toggle('active', a.dataset.view === name));
+  }
+  addEventListener('hashchange', apply);
+  apply();
+</script>
+</body>
+</html>

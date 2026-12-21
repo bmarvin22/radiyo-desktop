@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Radiyo
+GenericName=Radio player
+Comment=Live radio for the desktop
+Exec=radiyo
+Icon=radiyo
+Terminal=false
+Categories=Audio;AudioVideo;Player;Network;
+Keywords=radio;stream;station;music;
+StartupNotify=true
+StartupWMClass=radiyo

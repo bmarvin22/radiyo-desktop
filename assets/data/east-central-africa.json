@@ -1,0 +1,4908 @@
+{
+  "generated": "2026-12-08",
+  "description": "Verified live radio streams for East and Central Africa, grouped by country.",
+  "source": "Radio Browser directory (https://www.radio-browser.info) plus broadcaster and station websites",
+  "verification": "Every stream was requested on the generated date and returned audio (HTTP 200/206). HLS entries returned a valid .m3u8 playlist.",
+  "regions": [
+    {
+      "name": "East Africa",
+      "countries": [
+        {
+          "code": "BI",
+          "name": "Burundi",
+          "stationCount": 8,
+          "stations": [
+            {
+              "id": "curated:rtnb-cha-ne-1",
+              "name": "RTNB Chaîne 1",
+              "city": "Bujumbura",
+              "genre": "News",
+              "tags": [
+                "news",
+                "talk",
+                "public radio"
+              ],
+              "streamUrl": "https://radio1-stream.rtnb.bi/hls/master.m3u8",
+              "codec": "AAC",
+              "bitrate": "64 kbps",
+              "homepage": "https://rtnb.bi/",
+              "favicon": "",
+              "official": true,
+              "source": "broadcaster",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:rtnb-cha-ne-2",
+              "name": "RTNB Chaîne 2",
+              "city": "Bujumbura",
+              "genre": "Culture",
+              "tags": [
+                "culture",
+                "music",
+                "public radio"
+              ],
+              "streamUrl": "https://radio2-stream.rtnb.bi/hls/master.m3u8",
+              "codec": "AAC",
+              "bitrate": "64 kbps",
+              "homepage": "https://rtnb.bi/",
+              "favicon": "",
+              "official": true,
+              "source": "broadcaster",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:bonesha-fm",
+              "name": "Bonesha FM",
+              "city": "Bujumbura",
+              "genre": "News",
+              "tags": [
+                "news",
+                "talk",
+                "music"
+              ],
+              "streamUrl": "https://a9.asurahosting.com:8950/radio.mp3",
+              "codec": "MP3",
+              "bitrate": "",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "curated",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:nrg-burundi",
+              "name": "NRG Burundi",
+              "city": "Bujumbura",
+              "genre": "Music",
+              "tags": [
+                "music",
+                "hits",
+                "pop"
+              ],
+              "streamUrl": "https://stream.zeno.fm/p5nkyyxnt4uvv",
+              "codec": "AAC",
+              "bitrate": "",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "curated",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:radio-agakiza",
+              "name": "Radio Agakiza",
+              "city": "Bujumbura",
+              "genre": "Talk",
+              "tags": [
+                "christian",
+                "talk",
+                "music"
+              ],
+              "streamUrl": "https://cast6.my-control-panel.com/proxy/radioaga/stream",
+              "codec": "MP3",
+              "bitrate": "",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "curated",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:radio-peace-fm",
+              "name": "Radio Peace FM",
+              "city": "Bujumbura",
+              "genre": "Music",
+              "tags": [
+                "music",
+                "news",
+                "talk"
+              ],
+              "streamUrl": "https://stream.zeno.fm/s0244utefg8uv",
+              "codec": "AAC",
+              "bitrate": "",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "curated",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:heaven-fm-radio",
+              "name": "Heaven FM Radio",
+              "city": "Bujumbura",
+              "genre": "Talk",
+              "tags": [
+                "christian",
+                "talk",
+                "music"
+              ],
+              "streamUrl": "http://stream.zeno.fm/eequgfw72hhvv",
+              "codec": "MP3",
+              "bitrate": "",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "curated",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:433d25b8-5f8f-11e9-a622-52543be04c81",
+              "name": "RADIO MARIA BURUNDI",
+              "city": "",
+              "genre": "Religious",
+              "tags": [
+                "catholic",
+                "catholic radio",
+                "christian",
+                "religion",
+                "religious"
+              ],
+              "streamUrl": "http://dreamsiteradiocp.com:8058/stream",
+              "codec": "AAC+",
+              "bitrate": "64 kbps",
+              "homepage": "http://www.radiomaria.bi/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            }
+          ]
+        },
+        {
+          "code": "KM",
+          "name": "Comoros",
+          "stationCount": 8,
+          "stations": [
+            {
+              "id": "curated:rtb-bazimini",
+              "name": "RTB Bazimini",
+              "city": "Moroni",
+              "genre": "News",
+              "tags": [
+                "news",
+                "talk",
+                "public radio"
+              ],
+              "streamUrl": "https://stream.zeno.fm/y18gxs5b898uv",
+              "codec": "AAC",
+              "bitrate": "",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "curated",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:danda-fm-105-5",
+              "name": "DANDA FM 105.5",
+              "city": "Moroni",
+              "genre": "Music",
+              "tags": [
+                "music",
+                "hits",
+                "talk"
+              ],
+              "streamUrl": "https://stream.zeno.fm/87sr1b27bxhvv",
+              "codec": "AAC",
+              "bitrate": "",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "curated",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:m-radio",
+              "name": "M Radio",
+              "city": "Moroni",
+              "genre": "Music",
+              "tags": [
+                "music",
+                "hits",
+                "pop"
+              ],
+              "streamUrl": "https://stream.zeno.fm/b0y3da8zxqzuv",
+              "codec": "AAC",
+              "bitrate": "",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "curated",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:radio-ulanga",
+              "name": "Radio Ulanga",
+              "city": "Moroni",
+              "genre": "Community",
+              "tags": [
+                "community",
+                "music",
+                "talk"
+              ],
+              "streamUrl": "https://stream.zeno.fm/9h1ku1s92c9uv",
+              "codec": "AAC",
+              "bitrate": "",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "curated",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:radio-domoni-inter",
+              "name": "Radio Domoni Inter",
+              "city": "Domoni",
+              "genre": "Community",
+              "tags": [
+                "community",
+                "music",
+                "talk"
+              ],
+              "streamUrl": "http://www.domoni-inter.org:8000/live",
+              "codec": "MP3",
+              "bitrate": "",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "curated",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:radio-chifa",
+              "name": "Radio Chifa",
+              "city": "Moroni",
+              "genre": "Music",
+              "tags": [
+                "music",
+                "islamic",
+                "talk"
+              ],
+              "streamUrl": "http://164.132.107.52:8000/main",
+              "codec": "MP3",
+              "bitrate": "",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "curated",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:zawiya-fm",
+              "name": "ZAWIYA FM",
+              "city": "Moroni",
+              "genre": "Music",
+              "tags": [
+                "music",
+                "islamic",
+                "talk"
+              ],
+              "streamUrl": "https://listen.radioking.com/radio/400576/stream/452719",
+              "codec": "MP3",
+              "bitrate": "",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "curated",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:49962924-7cac-4b85-9eb0-b61afd5a1ead",
+              "name": "Radio Océan Indien",
+              "city": "",
+              "genre": "Music",
+              "tags": [
+                "africa",
+                "comoros",
+                "km"
+              ],
+              "streamUrl": "https://stream.vestaradio.com/RadioMRV",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://vestaradio.com/",
+              "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fvestaradio.com&size=128",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            }
+          ]
+        },
+        {
+          "code": "DJ",
+          "name": "Djibouti",
+          "stationCount": 0,
+          "stations": [],
+          "note": "No verified public audio stream was found. RTD (national broadcaster) publishes TV only; the Hero Radio Djibouti stream was offline when checked."
+        },
+        {
+          "code": "ER",
+          "name": "Eritrea",
+          "stationCount": 1,
+          "stations": [
+            {
+              "id": "curated:eritrean-music-radio",
+              "name": "Eritrean Music Radio",
+              "city": "Asmara",
+              "genre": "Music",
+              "tags": [
+                "music",
+                "eritrean",
+                "culture"
+              ],
+              "streamUrl": "https://linuxfreelancer.com:8443/test.mp3",
+              "codec": "AAC",
+              "bitrate": "",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "curated",
+              "verifiedAt": "2026-12-08"
+            }
+          ],
+          "note": "Only one independent stream could be verified. Dimtsi Hafash (national radio) publishes no public audio stream."
+        },
+        {
+          "code": "ET",
+          "name": "Ethiopia",
+          "stationCount": 12,
+          "stations": [
+            {
+              "id": "rb:4cc6b1aa-5bf4-4fa6-87d2-9c687a854f8a",
+              "name": "Ethio FM 107.8",
+              "city": "",
+              "genre": "Public Radio",
+              "tags": [
+                "public radio"
+              ],
+              "streamUrl": "https://stream.zeno.fm/72y045deqeruv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://zeno.fm/radio/ethiofm107_8/",
+              "favicon": "https://proxy.zeno.fm/content/stations/agxzfnplbm8tc3RhdHNyMgsSCkF1dGhDbGllbnQYgIDgpIe5mgsMCxIOU3RhdGlvblByb2ZpbGUYgIDglIiptQsMogEEemVubw/image/",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:ead338ab-3b2b-4835-bad0-dcc270b102f4",
+              "name": "FM ADDIS 97-1",
+              "city": "",
+              "genre": "Public Radio",
+              "tags": [
+                "public radio"
+              ],
+              "streamUrl": "https://stream.zeno.fm/rb6wbrap7yzuv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://zeno.fm/radio/ebc-fm-addis-97-1/",
+              "favicon": "https://proxy.zeno.fm/content/stations/agxzfnplbm8tc3RhdHNyMgsSCkF1dGhDbGllbnQYgICA4LLwzggMCxIOU3RhdGlvblByb2ZpbGUYgICQ_KLDtQoMogEEemVubw/image/",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:566306b4-6f54-4ab6-a238-adcef2b645fd",
+              "name": "Sheger FM 102.1",
+              "city": "",
+              "genre": "Music",
+              "tags": [],
+              "streamUrl": "https://stream.zenolive.com/y91n1vtbaw5tv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.shegerfm.com/",
+              "favicon": "https://static.wixstatic.com/media/b24dd6_6a29942fac4e4dbe808a5b20bd3732cc%7emv2.png/v1/fill/w_180%2ch_180%2clg_1%2cusm_0.66_1.00_0.01/b24dd6_6a29942fac4e4dbe808a5b20bd3732cc%7emv2.png",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:dbabf997-a292-4112-9cf8-308ba92ff2fa",
+              "name": "EBC Radio 104.7 Addis Abeba",
+              "city": "",
+              "genre": "News",
+              "tags": [
+                "music"
+              ],
+              "streamUrl": "https://stream.zeno.fm/2xguamap7yzuv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://ebc.et/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:dbbee4e3-a0ee-4405-9d70-2a558233dcc4",
+              "name": "Ahadu Radio",
+              "city": "",
+              "genre": "Music",
+              "tags": [],
+              "streamUrl": "https://stream.zeno.fm/txxpndf1wwzuv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.ahaduradio.com/",
+              "favicon": "https://cdn.brandfetch.io/domain/ahaduradio.com/fallback/lettermark/theme/dark/h/400/w/400/icon?c=1bfwsmEH20zzEfSNTed",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:1711b4da-1e44-49c1-98be-a690d8decacb",
+              "name": "Tizta ትዝታ FM",
+              "city": "Addis Ababa",
+              "genre": "Music",
+              "tags": [
+                "ambient",
+                "ethiopia",
+                "slow",
+                "tizta"
+              ],
+              "streamUrl": "https://stream.zeno.fm/55nlq5yzqlftv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://zeno.fm/radio/tizita-fm/",
+              "favicon": "https://zenoimages.s3.us-west-001.backblazeb2.com/7766189d-acbb-421a-ae31-20564c52dc76/images/logo",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:9192cd80-b402-4b63-b265-066d065b8659",
+              "name": "Taem Radio ጣዕም ሬድዮ",
+              "city": "Addis Ababa",
+              "genre": "Music",
+              "tags": [],
+              "streamUrl": "https://stream.zeno.fm/ffg8htkh1k0uv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.taemmedia.com/",
+              "favicon": "https://proxy.zeno.fm/content/stations/agxzfnplbm8tc3RhdHNyMgsSCkF1dGhDbGllbnQYgIDQ4cH5_woMCxIOU3RhdGlvblByb2ZpbGUYgIDQkcyS2QgMogEEemVubw/image/",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:5c0d053a-f28f-45dd-97cc-06d85209cdda",
+              "name": "TIRITA 97.6 FM",
+              "city": "Addis Ababa",
+              "genre": "Music",
+              "tags": [],
+              "streamUrl": "https://stream.zeno.fm/x751reg18zhvv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://stream.zeno.fm/x751reg18zhvv",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:5aa5f282-7346-4c61-af25-dbc61118df36",
+              "name": "Agelgl Radio",
+              "city": "",
+              "genre": "News",
+              "tags": [
+                "africa",
+                "et",
+                "ethiopia"
+              ],
+              "streamUrl": "https://stream.zeno.fm/bcvugxneddmtv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "",
+              "favicon": "https://ui-avatars.com/api/?name=Agelgl+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:448a7bdc-29b1-4953-b134-1e8ae5a087c6",
+              "name": "Jano FM",
+              "city": "",
+              "genre": "Music",
+              "tags": [
+                "african music"
+              ],
+              "streamUrl": "https://stream.zeno.fm/1cyn1as4v68uv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://zeno.fm/radio/jano-fm/",
+              "favicon": "https://forwardmystream.com/stations/500/janofm-5607.png",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:ca47343d-6126-4482-9ffe-42ea52f6c9c6",
+              "name": "Voice of Ethiopia",
+              "city": "",
+              "genre": "News",
+              "tags": [
+                "african music"
+              ],
+              "streamUrl": "https://node-34.zeno.fm/hubm64kkr2zuv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://zeno.fm/radio/voice-of-Ethiopia/",
+              "favicon": "https://zeno.fm/favicon.ico",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:5188257a-5ae1-4294-b6b5-479caae85f31",
+              "name": "Addis Music",
+              "city": "Addis Ababa",
+              "genre": "Music",
+              "tags": [
+                "ethiopia",
+                "music"
+              ],
+              "streamUrl": "https://stream.zeno.fm/umguj2baxdctv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://zeno.fm/radio/addis-music/",
+              "favicon": "https://proxy.zeno.fm/content/stations/391ffb41-ab1e-4423-b936-720f68d27937/image/",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            }
+          ]
+        },
+        {
+          "code": "KE",
+          "name": "Kenya",
+          "stationCount": 24,
+          "stations": [
+            {
+              "id": "curated:kbc-radio-taifa",
+              "name": "KBC Radio Taifa",
+              "city": "Nairobi",
+              "genre": "News",
+              "tags": [
+                "news",
+                "talk",
+                "swahili",
+                "public radio"
+              ],
+              "streamUrl": "https://stream.zeno.fm/ud2u96xst5quv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.kbc.co.ke/",
+              "favicon": "",
+              "official": true,
+              "source": "broadcaster",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:kbc-english-service",
+              "name": "KBC English Service",
+              "city": "Nairobi",
+              "genre": "News",
+              "tags": [
+                "news",
+                "talk",
+                "english",
+                "public radio"
+              ],
+              "streamUrl": "https://stream.zeno.fm/mhmwnyyst5quv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.kbc.co.ke/",
+              "favicon": "",
+              "official": true,
+              "source": "broadcaster",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:kbc-pwani-fm",
+              "name": "KBC Pwani FM",
+              "city": "Mombasa",
+              "genre": "Regional",
+              "tags": [
+                "swahili",
+                "coast",
+                "music"
+              ],
+              "streamUrl": "http://stream.zeno.fm/smhmfr1a94zuv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.kbc.co.ke/",
+              "favicon": "",
+              "official": true,
+              "source": "broadcaster",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:kbc-coro-fm",
+              "name": "KBC Coro FM",
+              "city": "Nyeri",
+              "genre": "Regional",
+              "tags": [
+                "kikuyu",
+                "music",
+                "talk"
+              ],
+              "streamUrl": "https://stream.zeno.fm/65sw1gyst5quv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.kbc.co.ke/",
+              "favicon": "",
+              "official": true,
+              "source": "broadcaster",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:kbc-minto-fm",
+              "name": "KBC Minto FM",
+              "city": "Kisii",
+              "genre": "Regional",
+              "tags": [
+                "kisii",
+                "music",
+                "talk"
+              ],
+              "streamUrl": "https://stream.zeno.fm/u3dw22zst5quv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.kbc.co.ke/",
+              "favicon": "",
+              "official": true,
+              "source": "broadcaster",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:kbc-mayienga-fm",
+              "name": "KBC Mayienga FM",
+              "city": "Kisumu",
+              "genre": "Regional",
+              "tags": [
+                "luo",
+                "music",
+                "talk"
+              ],
+              "streamUrl": "https://stream.zeno.fm/ayw9hk0st5quv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.kbc.co.ke/",
+              "favicon": "",
+              "official": true,
+              "source": "broadcaster",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:kbc-mwatu-fm",
+              "name": "KBC Mwatu FM",
+              "city": "Machakos",
+              "genre": "Regional",
+              "tags": [
+                "kamba",
+                "music",
+                "talk"
+              ],
+              "streamUrl": "https://stream.zeno.fm/ppe1pafexa0uv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.kbc.co.ke/",
+              "favicon": "",
+              "official": true,
+              "source": "broadcaster",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:kbc-kitwek-fm",
+              "name": "KBC Kitwek FM",
+              "city": "Eldoret",
+              "genre": "Regional",
+              "tags": [
+                "kalenjin",
+                "music",
+                "talk"
+              ],
+              "streamUrl": "http://stream.zeno.fm/gh67mvp8f2zuv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.kbc.co.ke/",
+              "favicon": "",
+              "official": true,
+              "source": "broadcaster",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:kbc-mwago-fm",
+              "name": "KBC Mwago FM",
+              "city": "Embu",
+              "genre": "Regional",
+              "tags": [
+                "meru",
+                "music",
+                "talk"
+              ],
+              "streamUrl": "http://stream.zeno.fm/3bp7c3sfx98uv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.kbc.co.ke/",
+              "favicon": "",
+              "official": true,
+              "source": "broadcaster",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:kbc-eastern-service",
+              "name": "KBC Eastern Service",
+              "city": "Garissa",
+              "genre": "Regional",
+              "tags": [
+                "somali",
+                "news",
+                "talk"
+              ],
+              "streamUrl": "https://stream.zeno.fm/v4hkyzy2tchvv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.kbc.co.ke/",
+              "favicon": "",
+              "official": true,
+              "source": "broadcaster",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:kbc-ingo-fm",
+              "name": "KBC Ingo FM",
+              "city": "Nairobi",
+              "genre": "Regional",
+              "tags": [
+                "swahili",
+                "music",
+                "talk"
+              ],
+              "streamUrl": "https://stream.zeno.fm/sxr6fxkgymzuv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.kbc.co.ke/",
+              "favicon": "",
+              "official": true,
+              "source": "broadcaster",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:kbc-iftiin-fm",
+              "name": "KBC Iftiin FM",
+              "city": "Wajir",
+              "genre": "Regional",
+              "tags": [
+                "somali",
+                "news",
+                "talk"
+              ],
+              "streamUrl": "http://stream.zeno.fm/1v7yr8499yzuv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.kbc.co.ke/",
+              "favicon": "",
+              "official": true,
+              "source": "broadcaster",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:kbc-ngemi-fm",
+              "name": "KBC Ngemi FM",
+              "city": "Nairobi",
+              "genre": "Regional",
+              "tags": [
+                "kikuyu",
+                "music",
+                "talk"
+              ],
+              "streamUrl": "https://stream.zeno.fm/bq8gnvsso0xuv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.kbc.co.ke/",
+              "favicon": "",
+              "official": true,
+              "source": "broadcaster",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:kbc-nosim-fm",
+              "name": "KBC Nosim FM",
+              "city": "Narok",
+              "genre": "Regional",
+              "tags": [
+                "maasai",
+                "music",
+                "talk"
+              ],
+              "streamUrl": "https://stream.zeno.fm/nw5wm356998uv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.kbc.co.ke/",
+              "favicon": "",
+              "official": true,
+              "source": "broadcaster",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:cf0316fa-091e-4dc4-92a7-d8b0bd0cad28",
+              "name": "Classic 105",
+              "city": "Nairobi",
+              "genre": "Pop",
+              "tags": [
+                "classic rock",
+                "hits",
+                "pop",
+                "talk"
+              ],
+              "streamUrl": "https://classic105-atunwadigital.streamguys1.com/classic105",
+              "codec": "MP3",
+              "bitrate": "192 kbps",
+              "homepage": "https://www.classic105.com/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:fc939579-455a-4593-9e0d-ee9df38f5c2f",
+              "name": "Radio Jambo",
+              "city": "Nairobi",
+              "genre": "Talk",
+              "tags": [
+                "news",
+                "sports",
+                "talk"
+              ],
+              "streamUrl": "https://radiojambo-atunwadigital.streamguys1.com/radiojambo",
+              "codec": "AAC",
+              "bitrate": "64 kbps",
+              "homepage": "https://www.radiojambo.co.ke/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:8ba4f8ed-3918-4985-b91f-d026c3286c12",
+              "name": "Kiss 100 Kenya",
+              "city": "",
+              "genre": "Pop",
+              "tags": [
+                "africa",
+                "ke",
+                "kenya"
+              ],
+              "streamUrl": "https://kiss100fm-atunwadigital.streamguys1.com/kiss100fm",
+              "codec": "AAC",
+              "bitrate": "64 kbps",
+              "homepage": "",
+              "favicon": "https://ui-avatars.com/api/?name=Kiss+100+Kenya&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:4ec5158e-5204-4fad-a329-da356b4b0a05",
+              "name": "98.4 Capital FM",
+              "city": "Nairobi",
+              "genre": "News",
+              "tags": [
+                "hits",
+                "local news",
+                "news",
+                "pop",
+                "rock"
+              ],
+              "streamUrl": "https://atunwadigital.streamguys1.com/capitalfm",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.capitalfm.co.ke/fresh/",
+              "favicon": "https://www.capitalfm.co.ke/apple-touch-icon.png",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:6c88484c-b01e-4018-b4cb-be4fdbcabee7",
+              "name": "Easy FM 101.5",
+              "city": "",
+              "genre": "Pop",
+              "tags": [
+                "soul"
+              ],
+              "streamUrl": "https://stream.zeno.fm/wvw02zaqpxquv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://zeno.fm/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:9f24cd6a-cf55-4128-a338-04284c2987f2",
+              "name": "Radio Maisha",
+              "city": "",
+              "genre": "Music",
+              "tags": [
+                "africa",
+                "ke",
+                "kenya"
+              ],
+              "streamUrl": "https://radiomaisha-atunwadigital.streamguys1.com/radiomaisha",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "",
+              "favicon": "https://ui-avatars.com/api/?name=Radio+Maisha&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:d7fe2087-cd0e-4d43-a958-c0eb5b05e670",
+              "name": "Milele FM",
+              "city": "",
+              "genre": "Music",
+              "tags": [
+                "africa",
+                "ke",
+                "kenya"
+              ],
+              "streamUrl": "https://milelefm-atunwadigital.streamguys1.com/milelefm",
+              "codec": "AAC",
+              "bitrate": "128 kbps",
+              "homepage": "",
+              "favicon": "https://ui-avatars.com/api/?name=Milele+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:f1871107-b19d-482b-b214-bd9013ebb2df",
+              "name": "Homeboyz Radio",
+              "city": "",
+              "genre": "Music",
+              "tags": [
+                "africa",
+                "ke",
+                "kenya"
+              ],
+              "streamUrl": "https://homeboyzradio-atunwadigital.streamguys1.com/homeboyzradio",
+              "codec": "AAC",
+              "bitrate": "64 kbps",
+              "homepage": "",
+              "favicon": "https://ui-avatars.com/api/?name=Homeboyz+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:7228ce8d-1758-40c2-8cae-e4bd430d87e9",
+              "name": "NATION FM",
+              "city": "",
+              "genre": "News",
+              "tags": [
+                "classical"
+              ],
+              "streamUrl": "http://stream.radiojar.com/3by7s8eg65quv",
+              "codec": "MP3",
+              "bitrate": "",
+              "homepage": "http://stream.radiojar.com/3by7s8eg65quv",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:ac15c045-6f16-4021-b35c-00b265b7201d",
+              "name": "Kameme FM",
+              "city": "",
+              "genre": "Regional",
+              "tags": [],
+              "streamUrl": "https://kamemefm-atunwadigital.streamguys1.com/kamemefm",
+              "codec": "AAC",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.mediamax.app/kameme-fm",
+              "favicon": "https://cdn.radiosphere.io/images/f6b2a79d-b842-40f7-993a-d0ec902b156f_1720863384.webp.90?type=medium&blocking=false",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            }
+          ]
+        },
+        {
+          "code": "MG",
+          "name": "Madagascar",
+          "stationCount": 10,
+          "stations": [
+            {
+              "id": "rb:94f00da6-4a0a-460e-b2cb-0eb8060ab2cb",
+              "name": "Radio Don Bosco",
+              "city": "",
+              "genre": "Catholic",
+              "tags": [
+                "catholic"
+              ],
+              "streamUrl": "http://onair15.xdevel.com:9248/;",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://rdb.mg/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:2fcb9b03-c68f-11e8-a498-52543be04c81",
+              "name": "RNA Madagascar",
+              "city": "",
+              "genre": "Music",
+              "tags": [],
+              "streamUrl": "http://drs-live-rna.gasy-internet.info:9001/;",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "http://www.rna-madagascar.com/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:e96fb826-5e77-4845-aedb-9b17c8e9c520",
+              "name": "Radio Vazo Gasy",
+              "city": "",
+              "genre": "Music",
+              "tags": [],
+              "streamUrl": "https://stream.radiovazogasy.com/stream?1.mp3",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://radiovazogasy.com/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:e7dc6cde-3da9-4b86-a677-7534ddf6d050",
+              "name": "MRE webradio",
+              "city": "",
+              "genre": "Music",
+              "tags": [
+                "africa",
+                "madagascar",
+                "mg"
+              ],
+              "streamUrl": "https://listen.radioking.com/radio/62953/stream/100504",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://radioking.com/",
+              "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:5f81d47e-ada0-4421-a65d-c3667b086034",
+              "name": "alefamusic",
+              "city": "",
+              "genre": "Music",
+              "tags": [
+                "africa",
+                "madagascar",
+                "mg"
+              ],
+              "streamUrl": "https://listen.radioking.com/radio/20/stream/635",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://radioking.com/",
+              "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:74bde3b3-b705-4131-96e4-d293d36912c0",
+              "name": "RDJ",
+              "city": "",
+              "genre": "Music",
+              "tags": [],
+              "streamUrl": "http://rdj966.net:8000/rdj966.mp3",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://rdj.mg/",
+              "favicon": "https://becakgalon.com/img/begal-fiveicon.png",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:73d8d53b-6321-4410-918c-40c5a5d4ae67",
+              "name": "Top Radio Madagascar",
+              "city": "",
+              "genre": "Top Radio",
+              "tags": [
+                "top radio"
+              ],
+              "streamUrl": "https://listen.radioking.com/radio/309053/stream/356036",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://web.topradio.mg/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:fd5ff0a1-cb72-4e36-9c4e-736586d65774",
+              "name": "Cevam Radio",
+              "city": "",
+              "genre": "Music",
+              "tags": [
+                "africa",
+                "madagascar",
+                "mg"
+              ],
+              "streamUrl": "https://listen.radioking.com/radio/331132/stream/379453",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://radioking.com/",
+              "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:0060ae50-b810-4245-9a93-5365a03e0e0b",
+              "name": "Radio Feon'ny Filazantsara",
+              "city": "",
+              "genre": "Christian Gosp",
+              "tags": [
+                "christian-gospel",
+                "educational"
+              ],
+              "streamUrl": "https://fpsnew1.listen2myradio.com:2199/listen.php?ip=82.145.63.6&port=8622&type=s1",
+              "codec": "MP3",
+              "bitrate": "",
+              "homepage": "https://www.flm-rff.org/",
+              "favicon": "https://flm-rff.org/logo.png",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:5616ee52-e903-4913-8fe4-60fe35190e99",
+              "name": "Radio Rock Madagascar",
+              "city": "",
+              "genre": "Music",
+              "tags": [],
+              "streamUrl": "https://tanjona.radioca.st/stream",
+              "codec": "MP3",
+              "bitrate": "192 kbps",
+              "homepage": "https://www.once.mg/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            }
+          ]
+        },
+        {
+          "code": "MW",
+          "name": "Malawi",
+          "stationCount": 14,
+          "stations": [
+            {
+              "id": "curated:mbc-radio-1",
+              "name": "MBC Radio 1",
+              "city": "Blantyre",
+              "genre": "News",
+              "tags": [
+                "news",
+                "talk",
+                "public radio"
+              ],
+              "streamUrl": "http://radiostream.mbc.mw:88/broadwavehigh.mp3?src=1",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.mbc.mw/",
+              "favicon": "",
+              "official": true,
+              "source": "broadcaster",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:mbc-radio-2",
+              "name": "MBC Radio 2",
+              "city": "Blantyre",
+              "genre": "Music",
+              "tags": [
+                "music",
+                "entertainment",
+                "public radio"
+              ],
+              "streamUrl": "http://radiostream.mbc.mw:86/broadwavehigh.mp3?src=1",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.mbc.mw/",
+              "favicon": "",
+              "official": true,
+              "source": "broadcaster",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:01f3b100-ff51-4bab-8588-e5b5d17ad905",
+              "name": "ZBS Zodiak FM",
+              "city": "",
+              "genre": "News",
+              "tags": [
+                "entertainment",
+                "local music",
+                "news",
+                "sport"
+              ],
+              "streamUrl": "https://ice31.securenetsystems.net/0079",
+              "codec": "AAC+",
+              "bitrate": "32 kbps",
+              "homepage": "https://zodiakmalawi.com/live-radio",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:3ff30192-e5c5-4d0b-94b4-7fd61f17bdb2",
+              "name": "Times Radio",
+              "city": "Blantyre",
+              "genre": "News",
+              "tags": [
+                "news",
+                "talk"
+              ],
+              "streamUrl": "https://ice31.securenetsystems.net/TIMESFM",
+              "codec": "AAC+",
+              "bitrate": "32 kbps",
+              "homepage": "https://times.mw/times-radio/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:a0989bf3-823f-4409-bbcd-2b36f4f0a8c8",
+              "name": "Timveni Online",
+              "city": "Lilongwe",
+              "genre": "News",
+              "tags": [
+                "children",
+                "news",
+                "sports",
+                "talk"
+              ],
+              "streamUrl": "https://strw3.openstream.co/495",
+              "codec": "AAC+",
+              "bitrate": "64 kbps",
+              "homepage": "https://timveni.org.mw/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:415a0f27-3378-4ce0-b1e5-05c8ea6dc439",
+              "name": "MIJ FM Malawi Institute of Journalism",
+              "city": "Blantyre",
+              "genre": "News",
+              "tags": [
+                "news",
+                "talk"
+              ],
+              "streamUrl": "http://65.108.124.70:7954/mij",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://mijmw.com/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:7adbdad1-ee3f-41c0-90b0-f46e86ee23d0",
+              "name": "Mlimi Radio",
+              "city": "Lilongwe",
+              "genre": "News",
+              "tags": [
+                "education",
+                "news",
+                "talk"
+              ],
+              "streamUrl": "https://play.streamafrica.net/mlimi",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.farmradiomw.org/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:e22b42d8-c4cb-44a8-b0e7-7ff32f159a48",
+              "name": "Radio Islam Malawi",
+              "city": "Limbe",
+              "genre": "News",
+              "tags": [
+                "education",
+                "islamic",
+                "news",
+                "religious",
+                "talk"
+              ],
+              "streamUrl": "https://s5.radio.co/s7b138c0fa/listen",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://radioislam.org.mw/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:1fb1aa25-4d6b-4345-a3a9-93d718a5e51e",
+              "name": "Power 101 digital",
+              "city": "Blantyre",
+              "genre": "News",
+              "tags": [
+                "education",
+                "news",
+                "sports",
+                "talk"
+              ],
+              "streamUrl": "https://stream.zeno.fm/rix7wcslvc0tv",
+              "codec": "MP3",
+              "bitrate": "320 kbps",
+              "homepage": "https://power101digital.wixsite.com/website",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:5e937021-8bbc-4a39-9dd2-7c89629ba7c5",
+              "name": "Voice of Livingstonia (VoL)",
+              "city": "Mzuzu",
+              "genre": "News",
+              "tags": [
+                "christian",
+                "news",
+                "talk"
+              ],
+              "streamUrl": "https://play.streamafrica.net/vol",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://ccapvol.wordpress.com/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:3365fd48-f30a-4ce2-9017-1166de2de1a0",
+              "name": "YONECO FM",
+              "city": "Zomba",
+              "genre": "Talk",
+              "tags": [
+                "education",
+                "talk"
+              ],
+              "streamUrl": "https://s7.myradiostream.com:60218/;;",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.yonecofm.com/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:141a7a90-99b2-47ac-9b13-a01668fbdcb7",
+              "name": "Capital FM Malawi",
+              "city": "",
+              "genre": "Music",
+              "tags": [
+                "africa",
+                "malawi",
+                "mw"
+              ],
+              "streamUrl": "https://node.stream-africa.com:8443/CapitalFM",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://node.stream-africa.com/",
+              "favicon": "https://ui-avatars.com/api/?name=Capital+FM+Malawi&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:4f153c6b-0d08-443c-b525-2e996385b62d",
+              "name": "Umunthu FM",
+              "city": "Nkhotakota",
+              "genre": "News",
+              "tags": [
+                "education",
+                "news",
+                "sports",
+                "talk"
+              ],
+              "streamUrl": "https://play.streamafrica.net/umunthu",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://umunthufm.net/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:37cb1f3d-9a49-40ec-af09-438c21fbcc65",
+              "name": "Blantyre Synod Radio",
+              "city": "Blantyre",
+              "genre": "News",
+              "tags": [
+                "christian",
+                "news",
+                "sports",
+                "talk"
+              ],
+              "streamUrl": "https://play.streamafrica.net/btsynod",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            }
+          ]
+        },
+        {
+          "code": "MU",
+          "name": "Mauritius",
+          "stationCount": 6,
+          "stations": [
+            {
+              "id": "rb:8b99281f-5cc6-4a2e-85db-012e4ca685ce",
+              "name": "Radio One",
+              "city": "",
+              "genre": "Music",
+              "tags": [],
+              "streamUrl": "https://centova57.instainternet.com/proxy/vivavoceltd?mp=/stream",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://radio1.mu/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:3447ded9-0b52-4f59-ad6b-d1a7259fdf28",
+              "name": "Radio Plus - Indiz",
+              "city": "",
+              "genre": "Bollywood",
+              "tags": [
+                "bollywood",
+                "hindi"
+              ],
+              "streamUrl": "https://streamer.radio.co/sed5c5a375/listen",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://live.radioplus.mu/webradio/indiz.html",
+              "favicon": "https://static-media.streema.com/media/cache/7e/87/7e878f2a00ddf5a8311c66914c6fc44d.jpg",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:8e93ea85-4b87-4210-9616-d3dc508693a5",
+              "name": "Hits FM",
+              "city": "",
+              "genre": "Music",
+              "tags": [
+                "africa",
+                "mauritius",
+                "mu"
+              ],
+              "streamUrl": "https://stream.zenolive.com/8e5h28q71bwtv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://zenolive.com/",
+              "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fzenolive.com&size=128",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:4d4f141e-250c-4d7a-8f21-c2c6352fc7a5",
+              "name": "NRJ Maurice",
+              "city": "",
+              "genre": "Music",
+              "tags": [
+                "africa",
+                "mauritius",
+                "mu"
+              ],
+              "streamUrl": "https://streaming.nrjaudio.fm/oudbea2h9r57",
+              "codec": "MP3",
+              "bitrate": "192 kbps",
+              "homepage": "",
+              "favicon": "https://ui-avatars.com/api/?name=NRJ+Maurice&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:beb06313-7d5c-4627-8360-f14b68e0e83d",
+              "name": "Radioplus Fever",
+              "city": "",
+              "genre": "Music",
+              "tags": [],
+              "streamUrl": "https://streamer.radio.co/s3fe39a4a4/listen",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://live.radioplus.mu/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:d7c6d471-0e42-4f73-8c2b-4c4203227d0e",
+              "name": "OUi Radio",
+              "city": "",
+              "genre": "Gospel",
+              "tags": [
+                "christian",
+                "christian music",
+                "christian praise&worship",
+                "christian-gospel",
+                "gospel"
+              ],
+              "streamUrl": "https://mu1stream.mushost.com:8443/",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.ouiradio.com/",
+              "favicon": "https://www.ouiradio.com/wp-content/uploads/2023/06/OUI-Radio-Logo-White-5000.png",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            }
+          ]
+        },
+        {
+          "code": "YT",
+          "name": "Mayotte",
+          "stationCount": 2,
+          "stations": [
+            {
+              "id": "rb:e237b7c7-6e8d-4591-9e7e-3e0453ce1371",
+              "name": "Radio Dziani",
+              "city": "Pamandzi",
+              "genre": "Music",
+              "tags": [],
+              "streamUrl": "https://listen.radioking.com/radio/3331/stream/63166",
+              "codec": "MP3",
+              "bitrate": "192 kbps",
+              "homepage": "https://dzianifm.fr/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:acb6af8a-c8e3-4bdb-ae7d-ceedab23e4b7",
+              "name": "Mayotte La 1ère",
+              "city": "",
+              "genre": "French Oversea",
+              "tags": [
+                "french overseas",
+                "public radio"
+              ],
+              "streamUrl": "https://mayotte.ice.infomaniak.ch/mayotte-128.mp3",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://la1ere.francetvinfo.fr/mayotte/",
+              "favicon": "https://la1ere.francetvinfo.fr/favicon.ico",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            }
+          ]
+        },
+        {
+          "code": "MZ",
+          "name": "Mozambique",
+          "stationCount": 10,
+          "stations": [
+            {
+              "id": "rb:80a56515-a3d8-4e77-95a0-e88962dc0843",
+              "name": "Rádio Moçambique Antena Nacional",
+              "city": "",
+              "genre": "News",
+              "tags": [
+                "news"
+              ],
+              "streamUrl": "https://node.stream-africa.com:8443/AntenaNacional",
+              "codec": "MP3",
+              "bitrate": "",
+              "homepage": "https://www.rm.co.mz/rm.co.mz/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:bf92d884-e8e0-479f-a356-38c04f6ac251",
+              "name": "Rádio Moçambique Emissor Provincial de Nampula",
+              "city": "Nampula",
+              "genre": "Folk",
+              "tags": [
+                "folk",
+                "news",
+                "talk"
+              ],
+              "streamUrl": "http://node.stream-africa.com:8000/Nampula",
+              "codec": "MP3",
+              "bitrate": "",
+              "homepage": "https://www.rm.co.mz/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:af946ff9-2910-4ed2-8fe3-40010f67a03b",
+              "name": "Rádio Miramar",
+              "city": "Maputo",
+              "genre": "News",
+              "tags": [
+                "news",
+                "pop",
+                "talk"
+              ],
+              "streamUrl": "https://nl.digitalrm.pt:8150/stream",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://miramar.co.mz/radio",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:957804bb-ed53-4da1-9aa3-390a4a90559c",
+              "name": "Rádio Cidade - Beira 105.2 FM",
+              "city": "",
+              "genre": "Music",
+              "tags": [],
+              "streamUrl": "https://node.stream-africa.com:8443/RadioCidadeBeira",
+              "codec": "MP3",
+              "bitrate": "",
+              "homepage": "https://www.rm.co.mz/canais/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:d25614ef-d56a-485d-8e50-d9b0fdd934d8",
+              "name": "LM Radio Mozambique",
+              "city": "",
+              "genre": "Music",
+              "tags": [],
+              "streamUrl": "https://edge.iono.fm/xice/392_medium.mp3",
+              "codec": "MP3",
+              "bitrate": "",
+              "homepage": "https://lmradio.co.mz/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:27ed7fa7-8401-4833-a8db-26c632fc7e98",
+              "name": "Radio Maria Moçambique",
+              "city": "Maputo",
+              "genre": "Gospel",
+              "tags": [
+                "christian",
+                "gospel",
+                "religious",
+                "talk"
+              ],
+              "streamUrl": "https://dreamsiteradiocp2.com/proxy/rmmozambique2?mp=/stream",
+              "codec": "AAC+",
+              "bitrate": "64 kbps",
+              "homepage": "https://www.radiomaria.org.mz/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:a5b6d9cd-4edc-4e7a-b52f-28f16977026d",
+              "name": "Super FM 101.9",
+              "city": "",
+              "genre": "Music",
+              "tags": [],
+              "streamUrl": "http://41.223.153.14:8000/;stream/1",
+              "codec": "MP3",
+              "bitrate": "96 kbps",
+              "homepage": "https://superfm.folhademaputo.co.mz/",
+              "favicon": "https://static.folhademaputo.co.mz/images_sfm/logo_superfm_108.png",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:09576e68-21af-497f-9f0b-d04875cef2e0",
+              "name": "Grandes Clássicos da Música Moçambicana",
+              "city": "",
+              "genre": "R&b/urban",
+              "tags": [
+                "r&b/urban"
+              ],
+              "streamUrl": "https://stream.surfernetwork.com/bm29ouxe0hrtv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://zeno.fm/radio/grandes-classicos-da-musica-mocambicana/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:f2c93f03-851e-4598-8940-8d4a2db01948",
+              "name": "Rádio 99Fm Moz",
+              "city": "Maputo",
+              "genre": "News",
+              "tags": [
+                "news",
+                "talk"
+              ],
+              "streamUrl": "https://streaming2.99fm.co.mz/stream",
+              "codec": "AAC",
+              "bitrate": "512 kbps",
+              "homepage": "https://www.99fm.co.mz/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:356bd77e-c18d-4019-ada2-0551b2463c52",
+              "name": "Rádio Terra",
+              "city": "Maputo",
+              "genre": "News",
+              "tags": [
+                "news",
+                "talk"
+              ],
+              "streamUrl": "https://stream.zeno.fm/vinnpmoaqopvv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://radioterra.online/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            }
+          ]
+        },
+        {
+          "code": "RW",
+          "name": "Rwanda",
+          "stationCount": 27,
+          "stations": [
+            {
+              "id": "rb:d05521ae-0b07-4c1e-ac57-939dc30771f0",
+              "name": "Radio Rwanda",
+              "city": "Kigali",
+              "genre": "Music",
+              "tags": [],
+              "streamUrl": "https://listen.rba.co.rw:8008/rwanda/",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://rba.co.rw/",
+              "favicon": "https://rba.co.rw/icon/icr_home_rwanda.png",
+              "official": true,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:8ff1237e-5f8e-11e9-a622-52543be04c81",
+              "name": "RADIO MARIA RWANDA",
+              "city": "",
+              "genre": "Talk",
+              "tags": [
+                "catholic",
+                "christian",
+                "cristiana",
+                "religion",
+                "religious"
+              ],
+              "streamUrl": "http://dreamsiteradiocp.com:8044/stream",
+              "codec": "AAC+",
+              "bitrate": "32 kbps",
+              "homepage": "http://www.radiomaria.rw/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:f2f65d44-2101-4742-9c93-314f124dedbf",
+              "name": "Magic FM",
+              "city": "Kigali",
+              "genre": "Dance",
+              "tags": [
+                "dance",
+                "pop"
+              ],
+              "streamUrl": "http://listen.rba.co.rw:8080/",
+              "codec": "MP3",
+              "bitrate": "185 kbps",
+              "homepage": "http://rba.co.rw/radio/7/Magic-Fm",
+              "favicon": "",
+              "official": true,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:c9630cb1-939c-4289-a035-fdcf1baf37ca",
+              "name": "Radio10",
+              "city": "",
+              "genre": "Music",
+              "tags": [
+                "africa",
+                "rw",
+                "rwanda"
+              ],
+              "streamUrl": "https://radio10rwanda-atunwadigital.streamguys1.com/Radio10Rwanda",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "",
+              "favicon": "https://ui-avatars.com/api/?name=Radio10&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:b67b9c30-7f40-46c5-8e1c-01b97dae17a5",
+              "name": "Ijwi ry Ubugorozi",
+              "city": "",
+              "genre": "Music",
+              "tags": [
+                "africa",
+                "rw",
+                "rwanda"
+              ],
+              "streamUrl": "https://listen.radioking.com/radio/627886/stream/690256",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://radioking.com/",
+              "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:3a4ef0c1-6fe9-49df-8b90-06baefd96d19",
+              "name": "92.8 Radio O",
+              "city": "",
+              "genre": "Music",
+              "tags": [
+                "africa",
+                "rw",
+                "rwanda"
+              ],
+              "streamUrl": "https://stream.zeno.fm/wek79fxvy7zuv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "",
+              "favicon": "https://ui-avatars.com/api/?name=92.8+Radio+O&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:39f40699-927d-4ba3-ae2d-8c60820743d4",
+              "name": "103.5 Capital Fm Kigali",
+              "city": "",
+              "genre": "Music",
+              "tags": [
+                "africa",
+                "rw",
+                "rwanda"
+              ],
+              "streamUrl": "https://stream.zeno.fm/wmf5p1176juvv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "",
+              "favicon": "https://ui-avatars.com/api/?name=103.5+Capital+Fm+Kigali&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:0516b8c8-dee9-4646-9952-855bf8bc0326",
+              "name": "Ahupa Visual Radio",
+              "city": "",
+              "genre": "Music",
+              "tags": [
+                "africa",
+                "rw",
+                "rwanda"
+              ],
+              "streamUrl": "https://stream.zeno.fm/mptnyfvb7ehvv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "",
+              "favicon": "https://ui-avatars.com/api/?name=Ahupa+Visual+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:5b4b4a06-6235-4b49-99dd-a12aa1050916",
+              "name": "SDA Radio station",
+              "city": "",
+              "genre": "Music",
+              "tags": [
+                "africa",
+                "rw",
+                "rwanda"
+              ],
+              "streamUrl": "https://stream.zeno.fm/tx5ktvnp4ehvv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "",
+              "favicon": "https://ui-avatars.com/api/?name=SDA+Radio+station&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:b099e625-1ed4-401c-81ae-115ef6fa1388",
+              "name": "MENYA FM",
+              "city": "",
+              "genre": "Music",
+              "tags": [],
+              "streamUrl": "https://stream.zeno.fm/k5rq7qwkggauv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.facebook.com/share/1EYify6fPH/",
+              "favicon": "https://images.zeno.fm/uOG0m4DEoqAlAohkUfT4sTOslg0TsvxX66pvr3lQbYU/rs:fit:170:170/g:ce:0:0/aHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2IwNzExOTU4LWE0YTMtNGJkMC05MjZmLWE4MTJhZTU5MzMyZC9pbWFnZS8_dT0xNzg0NzI5NjE4MzEx.webp",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:rw-radio-rwanda-inteko",
+              "name": "Radio Rwanda Inteko",
+              "city": "Kigali",
+              "genre": "News",
+              "tags": [
+                "parliament",
+                "news",
+                "talk",
+                "public radio"
+              ],
+              "streamUrl": "https://listen.rba.co.rw:8007/inteko",
+              "codec": "MP3",
+              "bitrate": "48 kbps",
+              "homepage": "https://www.rba.co.rw/radio/8/Radio-Inteko",
+              "favicon": "https://www.rba.co.rw/icon/icr_home_inteko.png",
+              "official": true,
+              "source": "broadcaster",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:rw-radio-huye",
+              "name": "Radio Huye",
+              "city": "Huye",
+              "genre": "Community",
+              "tags": [
+                "community",
+                "local news",
+                "kinyarwanda",
+                "public radio"
+              ],
+              "streamUrl": "https://listen.rba.co.rw:5053/huye",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.rba.co.rw/radio/5/Radio-Huye",
+              "favicon": "https://www.rba.co.rw/icon/icr_home_huye.png",
+              "official": true,
+              "source": "broadcaster",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:rw-radio-musanze",
+              "name": "Radio Musanze",
+              "city": "Musanze",
+              "genre": "Community",
+              "tags": [
+                "community",
+                "local news",
+                "kinyarwanda",
+                "public radio"
+              ],
+              "streamUrl": "https://listen.rba.co.rw:8003/musanze",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.rba.co.rw/radio/4/Radio-Musanze",
+              "favicon": "https://www.rba.co.rw/icon/icr_home_musanze.png",
+              "official": true,
+              "source": "broadcaster",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:rw-radio-nyagatare",
+              "name": "Radio Nyagatare",
+              "city": "Nyagatare",
+              "genre": "Community",
+              "tags": [
+                "community",
+                "local news",
+                "kinyarwanda",
+                "public radio"
+              ],
+              "streamUrl": "https://listen.rba.co.rw:3053/nyagatare",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.rba.co.rw/radio/3/Radio-Nyagatare",
+              "favicon": "https://www.rba.co.rw/icon/icr_home_nyagatare.png",
+              "official": true,
+              "source": "broadcaster",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:rw-radio-rubavu",
+              "name": "Radio Rubavu",
+              "city": "Rubavu",
+              "genre": "Community",
+              "tags": [
+                "community",
+                "local news",
+                "kinyarwanda",
+                "public radio"
+              ],
+              "streamUrl": "https://listen.rba.co.rw:8004/rubavu",
+              "codec": "MP3",
+              "bitrate": "96 kbps",
+              "homepage": "https://www.rba.co.rw/radio/2/Radio-Rubavu",
+              "favicon": "https://www.rba.co.rw/icon/icr_home_rubavu.png",
+              "official": true,
+              "source": "broadcaster",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:rw-radio-rusizi",
+              "name": "Radio Rusizi",
+              "city": "Rusizi",
+              "genre": "Community",
+              "tags": [
+                "community",
+                "local news",
+                "kinyarwanda",
+                "public radio"
+              ],
+              "streamUrl": "https://listen.rba.co.rw:8009/rusizi",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.rba.co.rw/radio/6/Radio-Rusizi",
+              "favicon": "https://www.rba.co.rw/icon/icr_home_rusizi.png",
+              "official": true,
+              "source": "broadcaster",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:rw-radio-salus",
+              "name": "Radio Salus",
+              "city": "Huye",
+              "genre": "College",
+              "tags": [
+                "university",
+                "college",
+                "education",
+                "talk"
+              ],
+              "streamUrl": "https://salus.ur.ac.rw/radio-stream.php",
+              "codec": "MP3",
+              "bitrate": "96 kbps",
+              "homepage": "https://salus.ur.ac.rw/",
+              "favicon": "https://salus.ur.ac.rw/uploads/Saluslogo.png",
+              "official": false,
+              "source": "broadcaster",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:rw-kt-radio",
+              "name": "KT Radio",
+              "city": "Kigali",
+              "genre": "News",
+              "tags": [
+                "news",
+                "talk",
+                "kigali",
+                "kinyarwanda"
+              ],
+              "streamUrl": "http://197.243.1.130:8006/k2dlivemp3",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.ktradio.rw/",
+              "favicon": "",
+              "official": true,
+              "source": "broadcaster",
+              "verifiedAt": "2026-12-09"
+            },
+            {
+              "id": "curated:rw-radio-one-rwanda",
+              "name": "Radio One Rwanda",
+              "city": "Kigali",
+              "genre": "Music",
+              "tags": [
+                "music",
+                "talk",
+                "kigali"
+              ],
+              "streamUrl": "https://prime.tv1.rw/radio/",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://tv1.rw/",
+              "favicon": "",
+              "official": true,
+              "source": "broadcaster",
+              "verifiedAt": "2026-12-09"
+            },
+            {
+              "id": "curated:rw-flash-fm",
+              "name": "Flash FM",
+              "city": "Kigali",
+              "genre": "Music",
+              "tags": [
+                "music",
+                "news",
+                "kigali"
+              ],
+              "streamUrl": "http://80.241.215.175:7410/;",
+              "codec": "MP3",
+              "bitrate": "64 kbps",
+              "homepage": "https://flash.rw/",
+              "favicon": "",
+              "official": true,
+              "source": "broadcaster",
+              "verifiedAt": "2026-12-09"
+            },
+            {
+              "id": "curated:rw-isango-star",
+              "name": "Isango Star",
+              "city": "Kigali",
+              "genre": "Talk",
+              "tags": [
+                "talk",
+                "music",
+                "kigali"
+              ],
+              "streamUrl": "http://80.241.215.175:8000/;",
+              "codec": "MP3",
+              "bitrate": "98 kbps",
+              "homepage": "https://isangostar.rw/",
+              "favicon": "",
+              "official": true,
+              "source": "broadcaster",
+              "verifiedAt": "2026-12-09"
+            },
+            {
+              "id": "curated:rw-104-1-power-fm",
+              "name": "104.1 Power FM",
+              "city": "Kigali",
+              "genre": "Music",
+              "tags": [
+                "music",
+                "youth",
+                "kigali"
+              ],
+              "streamUrl": "https://stream.casthost.net/listen/vision_radio_ltd1/radio.mp3",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "favicon": "",
+              "official": true,
+              "source": "broadcaster",
+              "verifiedAt": "2026-12-09"
+            },
+            {
+              "id": "curated:rw-umwezi-radio-95-3-fm",
+              "name": "Umwezi Radio 95.3 FM",
+              "city": "Kigali",
+              "genre": "News",
+              "tags": [
+                "news",
+                "talk",
+                "kigali"
+              ],
+              "streamUrl": "http://80.241.215.175:7480/;",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "favicon": "",
+              "official": true,
+              "source": "broadcaster",
+              "verifiedAt": "2026-12-09"
+            },
+            {
+              "id": "curated:rw-94-3-royal-fm",
+              "name": "94.3 Royal FM",
+              "city": "Kigali",
+              "genre": "Music",
+              "tags": [
+                "music",
+                "talk",
+                "kigali"
+              ],
+              "streamUrl": "https://s11.myradiostream.com/26760/listen.mp3",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.royalfm.rw/",
+              "favicon": "",
+              "official": true,
+              "source": "broadcaster",
+              "verifiedAt": "2026-12-09"
+            },
+            {
+              "id": "curated:rw-urban-radio-106-7-fm",
+              "name": "Urban Radio 106.7 FM",
+              "city": "Kigali",
+              "genre": "Music",
+              "tags": [
+                "urban",
+                "music",
+                "kigali"
+              ],
+              "streamUrl": "https://fire.doscast.com/8116/stream",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "favicon": "",
+              "official": true,
+              "source": "broadcaster",
+              "verifiedAt": "2026-12-09"
+            },
+            {
+              "id": "curated:rw-voice-fm-94-5",
+              "name": "Voice FM 94.5",
+              "city": "Rwamagana",
+              "genre": "Music",
+              "tags": [
+                "music",
+                "talk",
+                "eastern province"
+              ],
+              "streamUrl": "https://stream.rcast.net/73995",
+              "codec": "MP3",
+              "bitrate": "96 kbps",
+              "favicon": "",
+              "official": true,
+              "source": "broadcaster",
+              "verifiedAt": "2026-12-09"
+            },
+            {
+              "id": "curated:rw-city-radio-88-3",
+              "name": "City Radio 88.3",
+              "city": "Kigali",
+              "genre": "News",
+              "tags": [
+                "news",
+                "sport",
+                "music",
+                "kigali"
+              ],
+              "streamUrl": "https://media.watch.rw/radio/017ffc0f-3c85-46bd-9262-d034fa587d91/playlist.m3u8",
+              "codec": "AAC",
+              "bitrate": "",
+              "homepage": "https://cityradio.rw/",
+              "favicon": "",
+              "official": true,
+              "source": "broadcaster",
+              "verifiedAt": "2026-12-09"
+            }
+          ]
+        },
+        {
+          "code": "RE",
+          "name": "Réunion",
+          "stationCount": 10,
+          "stations": [
+            {
+              "id": "rb:c0dccbae-c3c0-4d19-b82c-d6803c4cc045",
+              "name": "Kreolkoneksyon Radio",
+              "city": "",
+              "genre": "Reggae",
+              "tags": [
+                "974",
+                "créole",
+                "reggae",
+                "réunion"
+              ],
+              "streamUrl": "https://listen.radioking.com/radio/511600/stream/569401",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.instagram.com/kreolkoneksyon/",
+              "favicon": "https://static2.mytuner.mobi/media/tvos_radios/343/kreolkoneksyon-radio.ce0c7492.jpg",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:e9bcc8c8-6905-44f3-ae5e-8fa8a30e1a2c",
+              "name": "Exo FM",
+              "city": "Ile De La Réunion",
+              "genre": "Music",
+              "tags": [],
+              "streamUrl": "https://exofmreunion.ice.infomaniak.ch/exofmreunion-64.aac",
+              "codec": "AAC+",
+              "bitrate": "64 kbps",
+              "homepage": "https://www.facebook.com/EXOFM974",
+              "favicon": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse2.mm.bing.net%2Fth%3Fid%3DOIP.Zy_N3_PJo7HCVKT1v4e1KQHaHa%26pid%3DApi&f=1&ipt=f66ce81e4c07f2889f8927e37f92e277716bfac06da60f0e1530c2e38d6ec189&ipo=images",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:3838cfe3-17d4-48df-879c-5861f7667e21",
+              "name": "Azot Radio",
+              "city": "",
+              "genre": "Creole",
+              "tags": [
+                "creole",
+                "réunion"
+              ],
+              "streamUrl": "https://azotradio1.ice.infomaniak.ch/azotradio1-128.mp3",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.azotradio.com/",
+              "favicon": "https://static2.mytuner.mobi/media/tvos_radios/kjys9gmfn5ce.png",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:e211bb01-7916-4a40-a371-990ff262b6f8",
+              "name": "RSL Radio",
+              "city": "",
+              "genre": "Runion",
+              "tags": [
+                "réunion"
+              ],
+              "streamUrl": "https://rslradio.ice.infomaniak.ch/rslradio-128.mp3",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "http://www.rslradio.fm/",
+              "favicon": "https://i.ibb.co/DfrhWk8F/epk-VRTsjbz-upscayl-2x-digital-art-4x.png",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:cbf511c1-629b-4059-ac84-bb6cdf95e35f",
+              "name": "SUN FM | 97.8 | 102 | 94.1",
+              "city": "",
+              "genre": "974",
+              "tags": [
+                "974",
+                "créole",
+                "réunion",
+                "saint-pierre"
+              ],
+              "streamUrl": "https://listen.radioking.com/radio/669814/stream/733864",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.sunfm.yt/",
+              "favicon": "https://static2.mytuner.mobi/media/tvos_radios/832/sun-fm-reunion.c24f8d79.png",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:879907df-654a-4a72-989e-b968ab51e818",
+              "name": "Réunion La 1ère",
+              "city": "",
+              "genre": "French Oversea",
+              "tags": [
+                "french overseas",
+                "public radio"
+              ],
+              "streamUrl": "https://reunion.ice.infomaniak.ch/reunion-128.mp3",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://la1ere.francetvinfo.fr/reunion/",
+              "favicon": "https://la1ere.francetvinfo.fr/favicon.ico",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:4352bcee-b886-4b95-9797-5fa965ce4f8e",
+              "name": "RTL Réunion",
+              "city": "",
+              "genre": "Runion",
+              "tags": [
+                "réunion"
+              ],
+              "streamUrl": "https://rtlre.ice.infomaniak.ch/rtlre-64.aac",
+              "codec": "AAC+",
+              "bitrate": "64 kbps",
+              "homepage": "http://rtl.re/",
+              "favicon": "https://i.ibb.co/5gQCcwXf/rtl-reunion-c54a4e9f.png",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:4ba829cf-0778-4843-8401-dcb8de5be67d",
+              "name": "Radio Merveille Océan Indien",
+              "city": "",
+              "genre": "974",
+              "tags": [
+                "974",
+                "créole",
+                "réunion"
+              ],
+              "streamUrl": "https://listen.radioking.com/radio/694373/stream/759203",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://play.radioking.io/radio-merveille-oc%C3%A9an-indien",
+              "favicon": "https://static2.mytuner.mobi/media/tvos_radios/940/radio-merveille-ocean-indien.d4bccf3f.jpg",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:68f54a30-1a76-4c81-8b25-626d9166a91f",
+              "name": "102FM.RE",
+              "city": "",
+              "genre": "Crole",
+              "tags": [
+                "créole",
+                "réunion",
+                "saint-pierre"
+              ],
+              "streamUrl": "https://ecmanager4.pro-fhi.net/102fmoriginale",
+              "codec": "MP3",
+              "bitrate": "320 kbps",
+              "homepage": "https://www.102fm.re/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:60ae9d8f-546f-4ab3-ab4d-e8907cfeb0ea",
+              "name": "Passion Tropical",
+              "city": "",
+              "genre": "Crole",
+              "tags": [
+                "créole",
+                "réunion"
+              ],
+              "streamUrl": "https://listen.radioking.com/radio/7495/stream/16988",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "http://www.passiontropical.re/",
+              "favicon": "https://static2.mytuner.mobi/media/tvos_radios/142/passion-tropical.cdd411fb.jpg",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            }
+          ]
+        },
+        {
+          "code": "SC",
+          "name": "Seychelles",
+          "stationCount": 6,
+          "stations": [
+            {
+              "id": "curated:sbc-paradise-fm",
+              "name": "SBC Paradise FM",
+              "city": "Victoria",
+              "genre": "Music",
+              "tags": [
+                "music",
+                "pop",
+                "public radio"
+              ],
+              "streamUrl": "https://streaming.fabrik.fm/paradise-fm/echocast/audio/index.m3u8",
+              "codec": "AAC",
+              "bitrate": "",
+              "homepage": "https://www.sbc.sc/radio/",
+              "favicon": "",
+              "official": true,
+              "source": "broadcaster",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:sbc-radyo-sesel",
+              "name": "SBC Radyo Sesel",
+              "city": "Victoria",
+              "genre": "News",
+              "tags": [
+                "news",
+                "creole",
+                "public radio"
+              ],
+              "streamUrl": "https://streaming.fabrik.fm/radyo-sesel/echocast/audio/index.m3u8",
+              "codec": "AAC",
+              "bitrate": "",
+              "homepage": "https://www.sbc.sc/radio/",
+              "favicon": "",
+              "official": true,
+              "source": "broadcaster",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:pure907",
+              "name": "Pure907",
+              "city": "Victoria",
+              "genre": "Music",
+              "tags": [
+                "music",
+                "hits",
+                "pop"
+              ],
+              "streamUrl": "https://s3.voscast.com:10815/stream",
+              "codec": "MP3",
+              "bitrate": "",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "curated",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:radio078",
+              "name": "Radio078",
+              "city": "Victoria",
+              "genre": "Music",
+              "tags": [
+                "music",
+                "hits",
+                "pop"
+              ],
+              "streamUrl": "https://cc6.beheerstream.com/proxy/radio078?mp=%2Fstream",
+              "codec": "MP3",
+              "bitrate": "",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "curated",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:radiosesel",
+              "name": "Radiosesel",
+              "city": "Victoria",
+              "genre": "Music",
+              "tags": [
+                "music",
+                "creole",
+                "culture"
+              ],
+              "streamUrl": "https://a8.asurahosting.com:8310/radio.mp3",
+              "codec": "MP3",
+              "bitrate": "",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "curated",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:radyo-tann-dada",
+              "name": "Radyo Tann Dada",
+              "city": "Victoria",
+              "genre": "Community",
+              "tags": [
+                "community",
+                "creole",
+                "talk"
+              ],
+              "streamUrl": "https://stream.zeno.fm/v2mvbwzxafhvv",
+              "codec": "AAC",
+              "bitrate": "",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "curated",
+              "verifiedAt": "2026-12-08"
+            }
+          ]
+        },
+        {
+          "code": "SO",
+          "name": "Somalia",
+          "stationCount": 5,
+          "stations": [
+            {
+              "id": "curated:radio-baidoa-89-5-fm",
+              "name": "Radio Baidoa 89.5 FM",
+              "city": "Baidoa",
+              "genre": "News",
+              "tags": [
+                "news",
+                "talk",
+                "somali"
+              ],
+              "streamUrl": "https://stream.zeno.fm/yxsfn746kg8uv",
+              "codec": "AAC",
+              "bitrate": "",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "curated",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:radio-borama",
+              "name": "Radio Borama",
+              "city": "Borama",
+              "genre": "News",
+              "tags": [
+                "news",
+                "talk",
+                "music"
+              ],
+              "streamUrl": "https://stream.zeno.fm/3bf77ar73hhvv",
+              "codec": "AAC",
+              "bitrate": "",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "curated",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:radio-al-misbaax-93-3-fm",
+              "name": "Radio Al-Misbaax 93.3 FM",
+              "city": "Mogadishu",
+              "genre": "Music",
+              "tags": [
+                "music",
+                "islamic",
+                "talk"
+              ],
+              "streamUrl": "https://radio.serversom.com:9330/stream",
+              "codec": "MP3",
+              "bitrate": "",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "curated",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:radio-codka-nabadda",
+              "name": "Radio Codka Nabadda",
+              "city": "Mogadishu",
+              "genre": "News",
+              "tags": [
+                "news",
+                "peace",
+                "talk"
+              ],
+              "streamUrl": "https://stream.zeno.fm/qrgug85nws8uv",
+              "codec": "AAC",
+              "bitrate": "",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "curated",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:darwiish-radio",
+              "name": "Darwiish Radio",
+              "city": "Las Anod",
+              "genre": "News",
+              "tags": [
+                "news",
+                "talk",
+                "music"
+              ],
+              "streamUrl": "https://servidor36-5.brlogic.com:7128/live",
+              "codec": "MP3",
+              "bitrate": "",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "curated",
+              "verifiedAt": "2026-12-08"
+            }
+          ]
+        },
+        {
+          "code": "SS",
+          "name": "South Sudan",
+          "stationCount": 2,
+          "stations": [
+            {
+              "id": "curated:radio-rafiki",
+              "name": "Radio Rafiki",
+              "city": "Juba",
+              "genre": "Community",
+              "tags": [
+                "community",
+                "music",
+                "talk"
+              ],
+              "streamUrl": "https://stream.zeno.fm/udotfjtyvf5vv",
+              "codec": "AAC",
+              "bitrate": "",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "curated",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:b121c00e-3a2c-4f87-bc40-1dfed61210fe",
+              "name": "Radio south sudan",
+              "city": "",
+              "genre": "News",
+              "tags": [
+                "information",
+                "music",
+                "news"
+              ],
+              "streamUrl": "https://stream2.svrdedicado.org/8056/stream",
+              "codec": "MP3",
+              "bitrate": "192 kbps",
+              "homepage": "https://radiosouthsudan.com/",
+              "favicon": "https://radiosouthsudan.com/static/media/logo_radio-south-sudan.50f8ba3f63682309d7f0.png",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            }
+          ],
+          "note": "SSBC (national broadcaster) has no public audio stream; commercial and community stations are listed."
+        },
+        {
+          "code": "TZ",
+          "name": "Tanzania",
+          "stationCount": 14,
+          "stations": [
+            {
+              "id": "rb:6127891e-b89d-4424-9e3f-7723b875465e",
+              "name": "East Africa Radio FM",
+              "city": "",
+              "genre": "Pop",
+              "tags": [
+                "african music",
+                "pop",
+                "soccer",
+                "sport",
+                "talk"
+              ],
+              "streamUrl": "https://eatv.radioca.st/stream",
+              "codec": "MP3",
+              "bitrate": "64 kbps",
+              "homepage": "https://www.eastafricaradio.com/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:d8acb5ef-b7d5-4fe4-8da1-709d08b52835",
+              "name": "Clouds FM",
+              "city": "",
+              "genre": "Music",
+              "tags": [],
+              "streamUrl": "http://eu6.fastcast4u.com:5306/;",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://cloudsmedia.co.tz/home/clouds-fm",
+              "favicon": "https://cloudsmedia.co.tz/build/assets/clouds_icon-4199f5a8.png",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:c96b7e9a-6da9-4ab6-8a9c-c0d87938dd5f",
+              "name": "Crown FM",
+              "city": "",
+              "genre": "Music",
+              "tags": [],
+              "streamUrl": "https://radio.crownmedia.co.tz:8443/crown",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://crownmedia.co.tz/crownfm/",
+              "favicon": "https://crownmedia.co.tz/wp-content/uploads/2024/04/CROWN-FM.jpg",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:7ed9b9a3-8420-4999-a62a-54d9cf41d4fe",
+              "name": "Capital Radio",
+              "city": "",
+              "genre": "News",
+              "tags": [
+                "news",
+                "talk"
+              ],
+              "streamUrl": "https://capitalradio.radioca.st/stream",
+              "codec": "MP3",
+              "bitrate": "64 kbps",
+              "homepage": "https://www.capitalradio.co.tz/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:a8051d12-4186-4b72-8345-5a8091499a5b",
+              "name": "Radio One Stereo",
+              "city": "",
+              "genre": "Music",
+              "tags": [],
+              "streamUrl": "https://radioonetanzania.radioca.st/stream",
+              "codec": "MP3",
+              "bitrate": "192 kbps",
+              "homepage": "https://www.radio1.co.tz/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:7b69e05c-85fb-49d2-a21b-7f185c8a7596",
+              "name": "E-FM Radio",
+              "city": "",
+              "genre": "Music",
+              "tags": [
+                "africa",
+                "tanzania",
+                "tz"
+              ],
+              "streamUrl": "https://efmradio-atunwadigital.streamguys1.com/efmradio",
+              "codec": "MP3",
+              "bitrate": "192 kbps",
+              "homepage": "",
+              "favicon": "https://ui-avatars.com/api/?name=E-FM+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:e83b42b2-23da-406b-89a4-4b600fc38db2",
+              "name": "Kiss FM Tanzania",
+              "city": "",
+              "genre": "Music",
+              "tags": [
+                "africa",
+                "tanzania",
+                "tz"
+              ],
+              "streamUrl": "https://s3.radio.co/sbe50ddddb/listen",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://s3.radio.co/",
+              "favicon": "https://ui-avatars.com/api/?name=Kiss+FM+Tanzania&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:e05c3c87-946e-4dde-b4b8-e0244917c068",
+              "name": "Nuru FM",
+              "city": "",
+              "genre": "Music",
+              "tags": [],
+              "streamUrl": "https://radiotadio.co.tz/nuru-fm-stream",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://radiotadio.co.tz/nurufm/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:7952db3d-98c8-4e32-932c-683a58d7cdff",
+              "name": "Mazingira FM 91.7",
+              "city": "",
+              "genre": "News",
+              "tags": [
+                "community",
+                "news",
+                "talk"
+              ],
+              "streamUrl": "https://radiotadio.co.tz/mazingira-fm-stream",
+              "codec": "MP3",
+              "bitrate": "96 kbps",
+              "homepage": "https://www.mazingirafm.co.tz/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:20043556-4ff4-45e4-be60-34854ee570a2",
+              "name": "Jambo FM",
+              "city": "",
+              "genre": "Music",
+              "tags": [
+                "africa",
+                "tanzania",
+                "tz"
+              ],
+              "streamUrl": "https://cast3.asurahosting.com/proxy/jambocom/stream",
+              "codec": "AAC+",
+              "bitrate": "96 kbps",
+              "homepage": "",
+              "favicon": "https://ui-avatars.com/api/?name=Jambo+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:2bd5571d-efb0-495b-96fb-bda7f192f46e",
+              "name": "Radio Uhai",
+              "city": "",
+              "genre": "Religious",
+              "tags": [
+                "christian"
+              ],
+              "streamUrl": "https://s2.citrus3.com:8050/stream",
+              "codec": "AAC",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.radiouhai.co.tz/",
+              "favicon": "https://www.radiouhai.co.tz/favicon/apple-touch-icon.png",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:b32453b3-769f-4aaf-aa52-156a3031d95f",
+              "name": "Times FM",
+              "city": "",
+              "genre": "Music",
+              "tags": [
+                "africa",
+                "tanzania",
+                "tz"
+              ],
+              "streamUrl": "https://stream.zeno.fm/3aorzyvpaymuv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "",
+              "favicon": "https://ui-avatars.com/api/?name=Times+FM&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:fee4e578-3c44-4bd1-bc7b-cd5385c2f1d0",
+              "name": "Radio Kwizera",
+              "city": "",
+              "genre": "Music",
+              "tags": [],
+              "streamUrl": "https://uk4-vn.mixstream.net/:8052/;listen.mp3",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://radiokwizera.co.tz/",
+              "favicon": "https://radiokwizera.co.tz/wp-content/uploads/2026/02/cropped-RadioKwizeraLogo.png",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:88083d75-5aa8-11e9-a622-52543be04c81",
+              "name": "RADIO MARIA TANZANIA",
+              "city": "",
+              "genre": "Religious",
+              "tags": [
+                "catholic",
+                "religion",
+                "talk"
+              ],
+              "streamUrl": "http://dreamsiteradiocp2.com:8034/stream",
+              "codec": "AAC+",
+              "bitrate": "32 kbps",
+              "homepage": "http://www.radiomaria.co.tz/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            }
+          ],
+          "note": "TBC (national broadcaster) streams through a web player that was unreachable; commercial stations are listed."
+        },
+        {
+          "code": "UG",
+          "name": "Uganda",
+          "stationCount": 14,
+          "stations": [
+            {
+              "id": "rb:056d990a-7b48-4e95-b91e-ce59ca2701e8",
+              "name": "Galaxy FM 100.2 FM ZZinna!",
+              "city": "",
+              "genre": "Music",
+              "tags": [
+                "african",
+                "african hip hop",
+                "dancehall"
+              ],
+              "streamUrl": "https://stream.zeno.fm/ahtmyttw5mftv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.galaxyfm.co.ug/",
+              "favicon": "https://www.galaxyfm.co.ug/wp-content/uploads/2018/01/Galaxy-FM-Logo.png",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:1af1c327-1872-462a-8b7b-d5aea5700e43",
+              "name": "Radio Simba",
+              "city": "Kampala",
+              "genre": "Music",
+              "tags": [
+                "music",
+                "news",
+                "talk"
+              ],
+              "streamUrl": "https://radiosimba-atunwadigital.streamguys1.com/radiosimba",
+              "codec": "MP3",
+              "bitrate": "96 kbps",
+              "homepage": "https://www.radiosimba.ug/",
+              "favicon": "https://www.radiosimba.ug/wp-content/uploads/2022/03/cropped-favicon-32x32-1-192x192.png",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:29578baf-5798-4cee-808a-84f5666d16bd",
+              "name": "Akaboozi 87.9 FM",
+              "city": "",
+              "genre": "Music",
+              "tags": [],
+              "streamUrl": "http://162.244.80.52:8732/stream",
+              "codec": "MP3",
+              "bitrate": "64 kbps",
+              "homepage": "https://www.akaboozi.com/",
+              "favicon": "https://akaboozi.com/wp-content/uploads/2024/06/favicon-150x150.png",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:764e1e79-bef9-4f94-861b-781a5f689d61",
+              "name": "88.2 Sanyu Fm",
+              "city": "",
+              "genre": "Music",
+              "tags": [
+                "music"
+              ],
+              "streamUrl": "http://s44.myradiostream.com:8138/stream",
+              "codec": "AAC+",
+              "bitrate": "48 kbps",
+              "homepage": "http://s44.myradiostream.com:8138/stream",
+              "favicon": "https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240128_230827656.jpg?alt=media&token=74ae2676-d017-457e-bf98-f5481ad246fb",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:86780c91-4067-4746-8ae2-96a8cb75f8c4",
+              "name": "Beat FM 96.3",
+              "city": "",
+              "genre": "Music",
+              "tags": [
+                "news"
+              ],
+              "streamUrl": "http://5230.cloudrad.io:8354/",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://tunein.com/radio/BEAT-FM-963-FM-UGANDA-s255517/",
+              "favicon": "https://www.facebook.com/favicon.ico",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:24431da2-cb1f-4838-a3f6-fd206f59af12",
+              "name": "KFM - Kampala - 93.3 FM (MP3)",
+              "city": "Kampala",
+              "genre": "Music",
+              "tags": [
+                "electronic",
+                "entertainment",
+                "music",
+                "news",
+                "talk show"
+              ],
+              "streamUrl": "http://radio.kfm.co.ug:8000/stream",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.kfm.co.ug/",
+              "favicon": "https://i.ibb.co/PZXM2c1C/517718440-10162980039425138-9078622882750722647-n.jpg",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:175cba5d-1fd0-4a79-b359-16548ae500ef",
+              "name": "91.2 Capital FM",
+              "city": "",
+              "genre": "News",
+              "tags": [],
+              "streamUrl": "https://capitalfm.cloudrad.io/stream",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://capitalradio.co.ug/",
+              "favicon": "https://capitalradio.co.ug/favicon.png",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:78abf55e-7118-4de7-86c4-662ef89283c9",
+              "name": "VISION RADIO",
+              "city": "",
+              "genre": "News",
+              "tags": [
+                "africa",
+                "ug",
+                "uganda"
+              ],
+              "streamUrl": "https://stream.zeno.fm/rmtdek37zxhvv",
+              "codec": "MP3",
+              "bitrate": "96 kbps",
+              "homepage": "",
+              "favicon": "https://ui-avatars.com/api/?name=VISION+RADIO&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:b2bcbf16-b180-45a8-afd4-ab77edfc284e",
+              "name": "107.9 Pearl Fm",
+              "city": "",
+              "genre": "Music",
+              "tags": [
+                "rock"
+              ],
+              "streamUrl": "https://dc4.serverse.com/proxy/pearlfm/stream",
+              "codec": "MP3",
+              "bitrate": "64 kbps",
+              "homepage": "https://dc4.serverse.com/proxy/pearlfm/stream",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:801b0097-38b9-4247-a1cb-052d1cf737dd",
+              "name": "91.2 Crooze FM",
+              "city": "",
+              "genre": "Music",
+              "tags": [],
+              "streamUrl": "https://stream.zeno.fm/vyxwdk08apxtv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://croozefm.com/",
+              "favicon": "https://croozefm.com/wp-content/uploads/2024/09/cropped-site-icon-180x180.png",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:13c6ed48-b0b5-4b3b-98b2-65a5582cb8a9",
+              "name": "Radio Maria",
+              "city": "",
+              "genre": "Religious",
+              "tags": [
+                "africa",
+                "ug",
+                "uganda"
+              ],
+              "streamUrl": "https://dreamsiteradiocp2.com/proxy/rmuganda2?mp=%2Fstream%3Fver%3D896679",
+              "codec": "AAC+",
+              "bitrate": "64 kbps",
+              "homepage": "https://dreamsiteradiocp2.com/",
+              "favicon": "https://ui-avatars.com/api/?name=Radio+Maria&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:5c80d758-f4ad-40bd-9fab-51c4cb2b4e86",
+              "name": "BUDDU FM",
+              "city": "",
+              "genre": "Music",
+              "tags": [
+                "🪷🪷🪷"
+              ],
+              "streamUrl": "https://dc4.serverse.com/proxy/ccmxrgub/stream",
+              "codec": "MP3",
+              "bitrate": "64 kbps",
+              "homepage": "https://www.livescore.cz/",
+              "favicon": "https://static.flashscore.com/res/_fs/image/4_favicons/_mobi/touch-icon-180x180.png?v=8",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:4cd715fe-82f8-4a6e-81a2-669d15981863",
+              "name": "90.6 Busoga One Fm",
+              "city": "",
+              "genre": "Current Affair",
+              "tags": [
+                "current affairs"
+              ],
+              "streamUrl": "https://stream.zeno.fm/xna2aad7gc9uv",
+              "codec": "MP3",
+              "bitrate": "112 kbps",
+              "homepage": "https://stream.zeno.fm/xna2aad7gc9uv",
+              "favicon": "https://static.flashscore.com/res/_fs/image/4_favicons/_mobi/touch-icon-180x180.png?v=8",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:e4dd5b57-dbd4-4db8-b412-0983ab617aa7",
+              "name": "NRG Radio Uganda",
+              "city": "",
+              "genre": "Music",
+              "tags": [],
+              "streamUrl": "https://dc4.serverse.com/proxy/nrgugstream/stream",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.nrgug.radio/",
+              "favicon": "https://www.nrgug.radio/nrg-logo-red.png",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            }
+          ],
+          "note": "UBC (national broadcaster) publishes no direct audio stream; commercial stations are listed."
+        },
+        {
+          "code": "ZM",
+          "name": "Zambia",
+          "stationCount": 12,
+          "stations": [
+            {
+              "id": "curated:znbc-radio-1",
+              "name": "ZNBC Radio 1",
+              "city": "Lusaka",
+              "genre": "News",
+              "tags": [
+                "news",
+                "talk",
+                "public radio"
+              ],
+              "streamUrl": "https://eu6.fastcast4u.com/proxy/radio1?mp=/1",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://znbc.co.zm/",
+              "favicon": "",
+              "official": true,
+              "source": "broadcaster",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:znbc-radio-2",
+              "name": "ZNBC Radio 2",
+              "city": "Lusaka",
+              "genre": "Music",
+              "tags": [
+                "music",
+                "entertainment",
+                "public radio"
+              ],
+              "streamUrl": "https://eu6.fastcast4u.com/proxy/radio2?mp=/1",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://znbc.co.zm/",
+              "favicon": "",
+              "official": true,
+              "source": "broadcaster",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:znbc-radio-4",
+              "name": "ZNBC Radio 4",
+              "city": "Lusaka",
+              "genre": "Regional",
+              "tags": [
+                "local languages",
+                "news",
+                "public radio"
+              ],
+              "streamUrl": "https://eu6.fastcast4u.com/proxy/radio4?mp=/1",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://znbc.co.zm/",
+              "favicon": "",
+              "official": true,
+              "source": "broadcaster",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:40e4671f-08b5-414e-8eb7-40e7c1e44911",
+              "name": "Kasama Radio",
+              "city": "",
+              "genre": "Music",
+              "tags": [
+                "africa",
+                "zambia",
+                "zm"
+              ],
+              "streamUrl": "https://stream.zeno.fm/n1p3a2urh98uv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "",
+              "favicon": "https://ui-avatars.com/api/?name=Kasama+Radio&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:7c1bcd3e-4809-42dd-9cfc-0deb0c3aa393",
+              "name": "Christian Nation FM 106.5",
+              "city": "Lusaka",
+              "genre": "Gospel",
+              "tags": [
+                "christian",
+                "gospel",
+                "religious"
+              ],
+              "streamUrl": "https://stream.zeno.fm/dcvyegbhys6uv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://play.google.com/store/apps/details?id=com.listen2myapp.listen2myapp532",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:dcdaa793-e285-4b94-b9cd-ccb620227991",
+              "name": "Komboni Radio",
+              "city": "Lusaka",
+              "genre": "News",
+              "tags": [
+                "news",
+                "talk"
+              ],
+              "streamUrl": "http://165.56.11.238:4590/Komboni",
+              "codec": "MP3",
+              "bitrate": "192 kbps",
+              "homepage": "https://kombonipobo.com/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:d13423d7-3b64-4b6b-a790-dfdf73e0ff50",
+              "name": "Q FM Zambia",
+              "city": "Lusaka",
+              "genre": "News",
+              "tags": [
+                "news",
+                "pop",
+                "talk"
+              ],
+              "streamUrl": "https://s3.myradiostream.com:7620/listen.mp3",
+              "codec": "AAC+",
+              "bitrate": "48 kbps",
+              "homepage": "http://www.qfmzambia.com/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:d2e26c04-b23b-4615-b790-83962e0d5f02",
+              "name": "YAR FM 89.7",
+              "city": "Kitwe",
+              "genre": "News",
+              "tags": [
+                "news",
+                "pop",
+                "rb",
+                "reggae",
+                "rock"
+              ],
+              "streamUrl": "https://stream.zeno.fm/vfkk2o41inzuv",
+              "codec": "MP3",
+              "bitrate": "64 kbps",
+              "homepage": "https://yarfm.com/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:6bfa46e3-81b0-4301-a3c8-4473b6fc2a74",
+              "name": "Joy FM Zambia",
+              "city": "Lusaka",
+              "genre": "News",
+              "tags": [
+                "news",
+                "pop",
+                "talk"
+              ],
+              "streamUrl": "https://stream.zeno.fm/17vmi8zjtt3vv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://joyfm.ptvzambia.com/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:17cc440f-ff0a-45f0-b19d-26d8c874a3d8",
+              "name": "Radio Christian Voice",
+              "city": "Lusaka",
+              "genre": "Music",
+              "tags": [],
+              "streamUrl": "https://streaming.shoutcast.com/rcv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://rcv.co.zm/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:6f13a428-4477-4c1e-a494-77c9e7b826e4",
+              "name": "Breeze FM Zambia",
+              "city": "Chipata",
+              "genre": "News",
+              "tags": [
+                "news",
+                "pop",
+                "talk"
+              ],
+              "streamUrl": "https://stream.zeno.fm/pwythexn1v8uv",
+              "codec": "AAC",
+              "bitrate": "19 kbps",
+              "homepage": "https://breezefmchipata.com/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:80ecb13e-384a-4d6c-933b-687a31dca30e",
+              "name": "Radio Mano 89.3FM",
+              "city": "Kasama",
+              "genre": "News",
+              "tags": [
+                "news",
+                "talk"
+              ],
+              "streamUrl": "https://stream.zeno.fm/ykxzsne4zkvuv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://zeno.fm/radio/radio-mano-89-3fm/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            }
+          ]
+        },
+        {
+          "code": "ZW",
+          "name": "Zimbabwe",
+          "stationCount": 12,
+          "stations": [
+            {
+              "id": "rb:3deb2ce9-86d6-4a4a-bdaa-7dbf96f5bc92",
+              "name": "Capitalk 100.4FM Harare",
+              "city": "Harare",
+              "genre": "African Music",
+              "tags": [
+                "african music"
+              ],
+              "streamUrl": "https://edge.iono.fm/xice/162_medium.aac",
+              "codec": "AAC",
+              "bitrate": "",
+              "homepage": "https://capitalkfm.co.zw/",
+              "favicon": "https://cdn-radiotime-logos.tunein.com/s295932d.png",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:ad214590-ed53-4b67-8747-cdbcbc953d0e",
+              "name": "National FM ZBC",
+              "city": "Harare",
+              "genre": "News",
+              "tags": [
+                "news",
+                "talk"
+              ],
+              "streamUrl": "https://mainradiostreaming.zbc.co.zw:8020/national.mp3",
+              "codec": "MP3",
+              "bitrate": "192 kbps",
+              "homepage": "https://www.nationalfm.co.zw/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:db115acb-05d7-44e6-b14d-7a35588aa8a0",
+              "name": "Radio Zimbabwe",
+              "city": "",
+              "genre": "News",
+              "tags": [
+                "music",
+                "news",
+                "talk",
+                "zbc",
+                "zimbabwe"
+              ],
+              "streamUrl": "https://mainradiostreaming.zbc.co.zw:8040/nhepfenuro.mp3",
+              "codec": "MP3",
+              "bitrate": "192 kbps",
+              "homepage": "https://www.radiozim.co.zw/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:7ebca806-72d8-41e1-9510-92cb1791c062",
+              "name": "Star FM 89.7",
+              "city": "",
+              "genre": "Music",
+              "tags": [],
+              "streamUrl": "https://edge.iono.fm/xice/159_medium.aac",
+              "codec": "AAC",
+              "bitrate": "",
+              "homepage": "https://www.starfm.co.zw/#&panel1-9",
+              "favicon": "https://www.starfm.co.zw/favicon.ico",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:2fe35e32-1836-4f03-9c3e-0608735584f4",
+              "name": "ZiFM Stereo",
+              "city": "Harare",
+              "genre": "News",
+              "tags": [
+                "news",
+                "talk"
+              ],
+              "streamUrl": "https://edge.iono.fm/xice/134_high.aac",
+              "codec": "AAC",
+              "bitrate": "",
+              "homepage": "https://zifmstereo.co.zw/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:0036a7aa-257e-4d3c-8b3c-ea6c16873360",
+              "name": "Skyz Metro FM",
+              "city": "Bulawayo",
+              "genre": "News",
+              "tags": [
+                "adult contemporary",
+                "hits",
+                "news",
+                "pop",
+                "talk"
+              ],
+              "streamUrl": "https://stream.zeno.fm/2634b6n4qy8uv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://skyzmetroradio.co.zw/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:4b5c334c-c9b6-48af-98f4-eadce9dac1dc",
+              "name": "Diamond FM",
+              "city": "Mutare",
+              "genre": "News",
+              "tags": [
+                "news",
+                "talk"
+              ],
+              "streamUrl": "https://edge.iono.fm/xice/160_medium.aac",
+              "codec": "AAC",
+              "bitrate": "",
+              "homepage": "https://diamondfm.co.zw/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:5c2dfdae-a9c7-4293-a807-9027a311c3de",
+              "name": "Classic 263",
+              "city": "Harare",
+              "genre": "News",
+              "tags": [
+                "news",
+                "sports",
+                "talk"
+              ],
+              "streamUrl": "https://mainradiostreaming.zbc.co.zw:8030/radio.mp3",
+              "codec": "MP3",
+              "bitrate": "320 kbps",
+              "homepage": "https://classic263.co.zw/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:bbd5f9e9-872e-4fe4-a643-247e7f24b751",
+              "name": "Platinum FM",
+              "city": "Chinhoyi",
+              "genre": "News",
+              "tags": [
+                "news",
+                "talk"
+              ],
+              "streamUrl": "https://edge.iono.fm/xice/161_medium.mp3",
+              "codec": "MP3",
+              "bitrate": "",
+              "homepage": "https://platinumfm.co.zw/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:806bd976-4257-420f-a0d3-8462f72b28fb",
+              "name": "Hevoi FM",
+              "city": "Masvingo",
+              "genre": "News",
+              "tags": [
+                "news",
+                "talk"
+              ],
+              "streamUrl": "https://s27.myradiostream.com:17754/;;",
+              "codec": "AAC+",
+              "bitrate": "32 kbps",
+              "homepage": "https://hevoifm.co.zw/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:a1938cc0-5458-4f05-a4db-e1c95624e377",
+              "name": "Kasambabezi FM",
+              "city": "Kariba",
+              "genre": "News",
+              "tags": [
+                "news",
+                "talk"
+              ],
+              "streamUrl": "https://stream.zeno.fm/5b5i6nuqbxtvv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://kasambabezifm.com/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:a7a0cea0-b9e0-4199-b208-fbfc396af413",
+              "name": "263 HiT Radio",
+              "city": "Harare",
+              "genre": "Gospel",
+              "tags": [
+                "gospel",
+                "talk"
+              ],
+              "streamUrl": "https://altair.streamerr.co/8180/stream",
+              "codec": "AAC+",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.263hitradio.co.uk/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Central Africa",
+      "countries": [
+        {
+          "code": "AO",
+          "name": "Angola",
+          "stationCount": 12,
+          "stations": [
+            {
+              "id": "rb:50f9adb4-ecf9-4e83-b06d-7a89d5f74b9b",
+              "name": "Radio Luanda",
+              "city": "Luanda",
+              "genre": "Music",
+              "tags": [],
+              "streamUrl": "https://paineldj5.com.br:20089/stream",
+              "codec": "AAC",
+              "bitrate": "64 kbps",
+              "homepage": "https://rna.ao/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:b0e6dd00-5909-4b82-aa43-9355f2ab05e0",
+              "name": "AfriRádio",
+              "city": "",
+              "genre": "Music",
+              "tags": [],
+              "streamUrl": "https://cast4.asurahosting.com/proxy/afriradi/stream",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://afriradio.co.ao/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:c5b1954b-b351-49a4-b621-1ca5528dce4c",
+              "name": "Rádio Nacional de Angola - Rádio 5",
+              "city": "Luanda",
+              "genre": "News",
+              "tags": [
+                "news",
+                "sports",
+                "talk"
+              ],
+              "streamUrl": "https://paineldj5.com.br:20088/stream",
+              "codec": "AAC",
+              "bitrate": "64 kbps",
+              "homepage": "https://rna.ao/rna.ao/radio-5/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:41eace33-d750-446d-8fff-05e041146ae5",
+              "name": "Radio Kuia Bue",
+              "city": "",
+              "genre": "African Music",
+              "tags": [
+                "african music",
+                "salsa"
+              ],
+              "streamUrl": "https://a11.asurahosting.com:7400/radio.aac",
+              "codec": "AAC+",
+              "bitrate": "64 kbps",
+              "homepage": "https://radiokuiabue.us/",
+              "favicon": "https://blogger.googleusercontent.com/img/a/AVvXsEjaxhBAuprxwqueMvQ9jmw8MD5rxew5OUYBENkO36-lOsH4bgVHalTTHO_O-mSgXnyTKK5-K97ZXQJ7LOn3FUjlOFsUv-cRszHhFPbyG_dbU4dUsRzOxjzTiiMefGk4cBMR48K1VrVqPa5GMKjA2N0qbBtWIsY_yI0CISj4u0z0UXLWujPAVDkBylI9Or4=s495",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:84ec8c80-b161-4521-9aee-ee0b2f33382c",
+              "name": "LAC - Luanda Antena Comercial",
+              "city": "Luanda",
+              "genre": "News",
+              "tags": [
+                "news",
+                "pop",
+                "talk"
+              ],
+              "streamUrl": "http://live.paineldj.com.br:8662/live",
+              "codec": "MP3",
+              "bitrate": "320 kbps",
+              "homepage": "https://www.lacluanda.co.ao/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:a35a8b3f-a089-4ede-b128-6632e1bb31fa",
+              "name": "Rádio Cultura Angola",
+              "city": "Luanda",
+              "genre": "Folk",
+              "tags": [
+                "folk",
+                "talk"
+              ],
+              "streamUrl": "https://paineldj5.com.br:20091/stream",
+              "codec": "AAC+",
+              "bitrate": "48 kbps",
+              "homepage": "https://rna.ao/rna.ao/radiochanels/rca/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:886b81d2-48d2-4e5f-8da1-8df165afbff4",
+              "name": "Rádio 8000",
+              "city": "Luanda",
+              "genre": "News",
+              "tags": [
+                "news",
+                "pop",
+                "talk"
+              ],
+              "streamUrl": "https://stream1.svrdedicado.org:7020/stream",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.radiozango8000.com/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:b02ae645-4681-4d1f-b70b-179a37f82b20",
+              "name": "Radio Nacional de Angola - Canal A",
+              "city": "Luanda",
+              "genre": "News",
+              "tags": [
+                "news",
+                "sports",
+                "talk"
+              ],
+              "streamUrl": "https://paineldj5.com.br:20087/stream",
+              "codec": "AAC",
+              "bitrate": "64 kbps",
+              "homepage": "https://rna.ao/rna.ao/canal-a/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:020497f0-24ed-47cf-9ec3-a72edc4151cb",
+              "name": "Rádio Romântica",
+              "city": "Luanda",
+              "genre": "Romantic",
+              "tags": [
+                "romantic"
+              ],
+              "streamUrl": "https://paineldj5.com.br:20129/stream",
+              "codec": "AAC",
+              "bitrate": "128 kbps",
+              "homepage": "https://play.google.com/store/apps/details?id=app.lw.radio.romantica",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:171dc3f5-16ee-4431-b586-6b3499144fbe",
+              "name": "Rádio Viana",
+              "city": "Viana",
+              "genre": "News",
+              "tags": [
+                "news",
+                "talk"
+              ],
+              "streamUrl": "https://paineldj5.com.br:20093/stream",
+              "codec": "AAC+",
+              "bitrate": "48 kbps",
+              "homepage": "https://rna.ao/rna.ao/radiochanels/radio-viana/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:09ed738e-43ad-4c80-afd6-ff99cd4a8615",
+              "name": "FM Afro",
+              "city": "Luanda",
+              "genre": "Afro Beat",
+              "tags": [
+                "afro beat"
+              ],
+              "streamUrl": "https://stream.zeno.fm/d91bup73pf9uv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.fmafro.com/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:05f8eeee-3ecc-4959-bc13-9bb5499756ba",
+              "name": "Rádio MFM",
+              "city": "Luanda",
+              "genre": "News",
+              "tags": [
+                "news",
+                "talk"
+              ],
+              "streamUrl": "https://centova87.instainternet.com/proxy/radiomfm?mp=/live",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://radiomfmangola.com/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            }
+          ]
+        },
+        {
+          "code": "CM",
+          "name": "Cameroon",
+          "stationCount": 12,
+          "stations": [
+            {
+              "id": "rb:077fa4a5-f45a-4715-af89-b9b5d358efaf",
+              "name": "CRTV Poste National",
+              "city": "Yaoundé",
+              "genre": "News",
+              "tags": [
+                "news",
+                "talk"
+              ],
+              "streamUrl": "https://10gb1.acangroup.org:8000/postenational",
+              "codec": "AAC",
+              "bitrate": "",
+              "homepage": "https://crtv.cm/radio/poste-nationale",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:1103e825-45bf-4952-a1f0-41bd0096eb9b",
+              "name": "Radio Balafon",
+              "city": "Littoral",
+              "genre": "Music",
+              "tags": [
+                "african",
+                "douala",
+                "music"
+              ],
+              "streamUrl": "https://broadcasting-channels.com:9043/listen.mp3",
+              "codec": "MP3",
+              "bitrate": "96 kbps",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:a125b303-dcd9-471e-b17e-0abd625dc310",
+              "name": "City FM",
+              "city": "Bamenda",
+              "genre": "News",
+              "tags": [
+                "news",
+                "sports",
+                "talk"
+              ],
+              "streamUrl": "https://stream.zeno.fm/5fvvyvybabetv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://cityfm88.com/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:b97ec788-e3ac-4889-8fe7-8514ab336cce",
+              "name": "Season Radio",
+              "city": "Douala",
+              "genre": "News",
+              "tags": [
+                "news",
+                "talk"
+              ],
+              "streamUrl": "https://stream.zeno.fm/rvilzsnnjdutv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://seasonmedia.net/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:e7a23f81-f41a-4bee-b58c-3846d1b627a1",
+              "name": "Radio Bonne Nouvelle",
+              "city": "Douala",
+              "genre": "Gospel",
+              "tags": [
+                "christian",
+                "gospel",
+                "news",
+                "talk"
+              ],
+              "streamUrl": "https://radiobonnenouvelle2.ice.infomaniak.ch/radiobonnenouvelle2-96.mp3",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.radiobonnenouvelle.org/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:6e30c825-3416-49c9-bd33-d45a89fe0c61",
+              "name": "CamerHits",
+              "city": "Yaoundé",
+              "genre": "African Music",
+              "tags": [
+                "african music",
+                "afro beat"
+              ],
+              "streamUrl": "https://camerhits.com/icecast/stream",
+              "codec": "MP3",
+              "bitrate": "",
+              "homepage": "https://camerhits.com/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:3d426e5d-d4c0-4b71-a6c9-8292c4702984",
+              "name": "Radio Veritas",
+              "city": "Douala",
+              "genre": "News",
+              "tags": [
+                "christian",
+                "news",
+                "talk"
+              ],
+              "streamUrl": "https://stream.zeno.fm/habvtzvnqxiuv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:1a3731ba-a3ad-4a7a-a80a-2fcf7d481679",
+              "name": "Life FM",
+              "city": "Buea",
+              "genre": "Gospel",
+              "tags": [
+                "christian",
+                "gospel",
+                "talk"
+              ],
+              "streamUrl": "https://s41.myradiostream.com:39496/listen.mp3",
+              "codec": "MP3",
+              "bitrate": "192 kbps",
+              "homepage": "https://play.google.com/store/apps/details?id=com.lifefmbuea.radio",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:433018fd-bbb5-458b-becf-c9ab40dcd84c",
+              "name": "Rush FM 104.5",
+              "city": "Bamenda",
+              "genre": "News",
+              "tags": [
+                "news",
+                "sports",
+                "talk"
+              ],
+              "streamUrl": "https://stream.zeno.fm/8ggdk1wbtc9uv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:0ecb9927-dd0e-4300-bce9-0b01b37630c2",
+              "name": "Hausafulani Radio",
+              "city": "Yaoundé",
+              "genre": "Hits",
+              "tags": [
+                "hits"
+              ],
+              "streamUrl": "https://listen.radioking.com/radio/876181/stream/946306",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:eec60ac0-1b1b-46f2-ab07-f8dfae484840",
+              "name": "Radio Ar-Rissala FM",
+              "city": "Yaoundé",
+              "genre": "News",
+              "tags": [
+                "news",
+                "religious",
+                "talk"
+              ],
+              "streamUrl": "https://stream.zeno.fm/brrqmyub0xhvv",
+              "codec": "MP3",
+              "bitrate": "64 kbps",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:82fa893b-a893-452f-95dd-eeb5c2fa726d",
+              "name": "CRTV 237 Webradio",
+              "city": "Centre",
+              "genre": "Cameroon",
+              "tags": [
+                "cameroon",
+                "crtv",
+                "generaliste",
+                "public"
+              ],
+              "streamUrl": "https://237webradio.ice.infomaniak.ch/crtv237webradio-128.aac",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.crtv.cm/radio/crtv237webradio",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            }
+          ]
+        },
+        {
+          "code": "CF",
+          "name": "Central African Republic",
+          "stationCount": 4,
+          "stations": [
+            {
+              "id": "curated:radio-ndeke-luka",
+              "name": "Radio Ndeke Luka",
+              "city": "Bangui",
+              "genre": "News",
+              "tags": [
+                "news",
+                "talk",
+                "music"
+              ],
+              "streamUrl": "https://stream.radiondekeluka.org/ndekeluka",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://www.radiondekeluka.org/",
+              "favicon": "",
+              "official": false,
+              "source": "curated",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:guira-fm",
+              "name": "Guira FM",
+              "city": "Bangui",
+              "genre": "Music",
+              "tags": [
+                "music",
+                "hits",
+                "news"
+              ],
+              "streamUrl": "https://audio-edge-kef8b.ams.s.radiomast.io/ce42a7f0-b3a7-47ee-9eb2-97009bba3c2a",
+              "codec": "AAC",
+              "bitrate": "",
+              "homepage": "https://www.guirafm.com/",
+              "favicon": "",
+              "official": false,
+              "source": "curated",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:hit-radio-rca",
+              "name": "HIT RADIO RCA",
+              "city": "Bangui",
+              "genre": "Music",
+              "tags": [
+                "afrobeats",
+                "hits",
+                "music"
+              ],
+              "streamUrl": "https://hr-rca.ice.infomaniak.ch/hr-rca-64.aac",
+              "codec": "AAC",
+              "bitrate": "64 kbps",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "curated",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:ya-rona-fm",
+              "name": "YA RONA FM",
+              "city": "Bangui",
+              "genre": "Music",
+              "tags": [
+                "music",
+                "sango",
+                "community"
+              ],
+              "streamUrl": "https://stream.zeno.fm/ic5oydysgw9uv",
+              "codec": "AAC",
+              "bitrate": "",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "curated",
+              "verifiedAt": "2026-12-08"
+            }
+          ]
+        },
+        {
+          "code": "TD",
+          "name": "Chad",
+          "stationCount": 3,
+          "stations": [
+            {
+              "id": "curated:radio-tchad",
+              "name": "Radio Tchad",
+              "city": "N'Djamena",
+              "genre": "News",
+              "tags": [
+                "news",
+                "talk",
+                "public radio"
+              ],
+              "streamUrl": "https://strhls.streamakaci.tv/str_tchad_radio/str_tchad_radio/icecast.audio",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://rnt.td/",
+              "favicon": "",
+              "official": true,
+              "source": "broadcaster",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:hit-radio-tchad",
+              "name": "Hit Radio Tchad",
+              "city": "N'Djamena",
+              "genre": "Music",
+              "tags": [
+                "music",
+                "hits",
+                "pop"
+              ],
+              "streamUrl": "https://hr-tchad.ice.infomaniak.ch/hr-tchad-64.aac",
+              "codec": "AAC",
+              "bitrate": "64 kbps",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "curated",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:radio-ndarason-international",
+              "name": "Radio Ndarason International",
+              "city": "N'Djamena",
+              "genre": "News",
+              "tags": [
+                "news",
+                "talk",
+                "community"
+              ],
+              "streamUrl": "https://c26.radioboss.fm:8679/stream",
+              "codec": "MP3",
+              "bitrate": "",
+              "homepage": "https://www.radiondarason.com/",
+              "favicon": "",
+              "official": false,
+              "source": "curated",
+              "verifiedAt": "2026-12-08"
+            }
+          ]
+        },
+        {
+          "code": "CD",
+          "name": "DR Congo",
+          "stationCount": 12,
+          "stations": [
+            {
+              "id": "rb:351eaaf0-2d2a-446b-8288-9f850588ba47",
+              "name": "Top Congo FM",
+              "city": "",
+              "genre": "Informations",
+              "tags": [
+                "informations"
+              ],
+              "streamUrl": "https://topcongofm2.ice.infomaniak.ch/topcongofm2-64.mp3",
+              "codec": "MP3",
+              "bitrate": "96 kbps",
+              "homepage": "http://domain.com/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:d6b7ed15-21f1-4fcf-90d3-bff25f6f9b4c",
+              "name": "Congo RDC - Radio Okapi Kinshasa",
+              "city": "",
+              "genre": "Music",
+              "tags": [],
+              "streamUrl": "https://servidor30-5.brlogic.com:7090/live",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:877b1a8c-e403-4b98-9060-2f255884e53c",
+              "name": "Radio Mix Congolaise",
+              "city": "Kinshasa",
+              "genre": "Soukous",
+              "tags": [
+                "soukous"
+              ],
+              "streamUrl": "https://stream.zeno.fm/qe5g83upga0uv",
+              "codec": "AAC",
+              "bitrate": "96 kbps",
+              "homepage": "https://zeno.fm/radio/radio-mix-congolaise/",
+              "favicon": "https://images.zeno.fm/fzjwSLDd-HMj8y7DUl0WRMPCuvgxfydRbyqG3hApFBg/rs:fit:240:240/g:ce:0:0/aHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSURROFBDcnZBZ01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSURRb09EaS1Ba01vZ0VFZW1WdWJ3L2ltYWdlLz91cGRhdGVkPTE2NzcxNDY0NDMwMDA.webp",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:870bfa1a-2c13-4f04-92a9-be5990b28e97",
+              "name": "Innovation FM",
+              "city": "Kasai",
+              "genre": "Culture",
+              "tags": [
+                "african music",
+                "community",
+                "culture",
+                "education",
+                "information"
+              ],
+              "streamUrl": "https://radio.fdvi.org/live",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://radio.fdvi.org/",
+              "favicon": "https://radio.fdvi.org/assets/images/logo-innovation.png",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:526030ed-2361-4fcb-b221-d2d70ad27fb8",
+              "name": "Watoto Radio",
+              "city": "",
+              "genre": "Music",
+              "tags": [],
+              "streamUrl": "https://stream.zeno.fm/xwx18us91k8uv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://watotoradio.info/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:6a564f60-d5bb-4952-bcdd-45b10d3897cc",
+              "name": "Congo RDC - Radio Pourim Kinshasa",
+              "city": "",
+              "genre": "African Music",
+              "tags": [
+                "african music"
+              ],
+              "streamUrl": "https://zoka.radioca.st/;",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:b83ab31c-dc83-4460-88ef-bc194436791f",
+              "name": "Congo RDC - Canal Unigom 105.5 FM - Goma",
+              "city": "",
+              "genre": "Music",
+              "tags": [],
+              "streamUrl": "https://stream.surfernetwork.com/fggeivo12mruv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:c5aa658b-3305-44fb-b956-63bccd97e012",
+              "name": "LAVDC",
+              "city": "",
+              "genre": "Rumba",
+              "tags": [
+                "rumba"
+              ],
+              "streamUrl": "http://stream.zeno.fm/6ya7cvxnff9uv",
+              "codec": "AAC",
+              "bitrate": "128 kbps",
+              "homepage": "http://www.lavdc.net/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:14929aa2-ae5f-4689-94aa-4d2389215dc2",
+              "name": "Congo RDC - Radio Tayna RTCT Goma",
+              "city": "",
+              "genre": "Music",
+              "tags": [],
+              "streamUrl": "https://stream.zeno.fm/ide8zzvajbcvv",
+              "codec": "AAC",
+              "bitrate": "128 kbps",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:cd49a68c-e1f2-476e-9e1f-3f85c1dfedfc",
+              "name": "GEANT RADIO",
+              "city": "Democratic Republic of the Congo",
+              "genre": "Music",
+              "tags": [
+                "africa",
+                "cd",
+                "democratic-republic-of-the-congo"
+              ],
+              "streamUrl": "https://servidor31.brlogic.com:7070/live",
+              "codec": "MP3",
+              "bitrate": "96 kbps",
+              "homepage": "https://servidor31.brlogic.com/",
+              "favicon": "https://ui-avatars.com/api/?name=GEANT+RADIO&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:785249cf-6270-4784-b35e-41cf2b212b5b",
+              "name": "MILLENIUM RADIO",
+              "city": "",
+              "genre": "Music",
+              "tags": [],
+              "streamUrl": "http://stream.zeno.fm/471pmgfd5f8uv",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://zeno.fm/millenium-radioh1tmcgfd5f8uv/",
+              "favicon": "https://zeno.fm/favicon.ico",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:db343ca6-5aa4-11e9-a622-52543be04c81",
+              "name": "RADIO MARIA DEM.REP. CONGO",
+              "city": "",
+              "genre": "Religious",
+              "tags": [
+                "catholic",
+                "religion",
+                "talk"
+              ],
+              "streamUrl": "http://dreamsiteradiocp.com:8116/stream",
+              "codec": "AAC+",
+              "bitrate": "64 kbps",
+              "homepage": "http://www.radiomaria.cd/",
+              "favicon": "",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            }
+          ]
+        },
+        {
+          "code": "GQ",
+          "name": "Equatorial Guinea",
+          "stationCount": 3,
+          "stations": [
+            {
+              "id": "curated:radio-rzo-guinea-ecuatorial",
+              "name": "Radio RZO Guinea Ecuatorial",
+              "city": "Malabo",
+              "genre": "News",
+              "tags": [
+                "news",
+                "talk",
+                "music"
+              ],
+              "streamUrl": "https://stream.zeno.fm/bvc2vhtg4p8uv",
+              "codec": "AAC",
+              "bitrate": "",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "curated",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:radio-onda-digital-fm",
+              "name": "Radio Onda Digital FM",
+              "city": "Bata",
+              "genre": "Music",
+              "tags": [
+                "music",
+                "hits",
+                "talk"
+              ],
+              "streamUrl": "https://stream.zeno.fm/w7eftbxx9u8uv",
+              "codec": "AAC",
+              "bitrate": "",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "curated",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:kesere-radio-100-3-fm",
+              "name": "KESERE Radio 100.3 FM",
+              "city": "Bata",
+              "genre": "Community",
+              "tags": [
+                "community",
+                "music",
+                "talk"
+              ],
+              "streamUrl": "https://stream.zeno.fm/nrxmq26sc0hvv",
+              "codec": "AAC",
+              "bitrate": "",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "curated",
+              "verifiedAt": "2026-12-08"
+            }
+          ],
+          "note": "Radio Malabo / RNGE stream host was unreachable when checked; three independent stations are listed."
+        },
+        {
+          "code": "GA",
+          "name": "Gabon",
+          "stationCount": 6,
+          "stations": [
+            {
+              "id": "curated:hit-radio-gabon",
+              "name": "HIT RADIO GABON",
+              "city": "Libreville",
+              "genre": "Music",
+              "tags": [
+                "afrobeats",
+                "hits",
+                "music"
+              ],
+              "streamUrl": "https://hr-gabon.ice.infomaniak.ch/hr-gabon-128.mp3",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "curated",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:nrj-241",
+              "name": "NRJ 241",
+              "city": "Libreville",
+              "genre": "Music",
+              "tags": [
+                "pop",
+                "hits",
+                "music"
+              ],
+              "streamUrl": "https://stream.zeno.fm/pty9ss0nxrhvv",
+              "codec": "AAC",
+              "bitrate": "",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "curated",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:radio-ndougou",
+              "name": "Radio Ndougou",
+              "city": "Libreville",
+              "genre": "Music",
+              "tags": [
+                "music",
+                "afrobeat",
+                "talk"
+              ],
+              "streamUrl": "http://listen.radioking.com/radio/773216/stream/840551",
+              "codec": "MP3",
+              "bitrate": "",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "curated",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:top-fm-105-5",
+              "name": "TOP FM 105.5",
+              "city": "Libreville",
+              "genre": "Music",
+              "tags": [
+                "music",
+                "hits",
+                "pop"
+              ],
+              "streamUrl": "https://stream.zeno.fm/827yduy4rchvv",
+              "codec": "AAC",
+              "bitrate": "",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "curated",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:baobab-fm",
+              "name": "Baobab FM",
+              "city": "Libreville",
+              "genre": "Music",
+              "tags": [
+                "music",
+                "culture",
+                "talk"
+              ],
+              "streamUrl": "https://stream.zeno.fm/tqudq1kngetuv",
+              "codec": "AAC",
+              "bitrate": "",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "curated",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:radio-mimongo",
+              "name": "Radio Mimongo",
+              "city": "Mimongo",
+              "genre": "Community",
+              "tags": [
+                "community",
+                "music",
+                "talk"
+              ],
+              "streamUrl": "https://stream.zeno.fm/ka6k832gtuhvv",
+              "codec": "AAC",
+              "bitrate": "",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "curated",
+              "verifiedAt": "2026-12-08"
+            }
+          ],
+          "note": "Radio Gabon’s web player was offline when checked; commercial stations are listed."
+        },
+        {
+          "code": "CG",
+          "name": "Republic of the Congo",
+          "stationCount": 3,
+          "stations": [
+            {
+              "id": "rb:b0c6eeb2-adda-46ab-bcb4-8dbff649e5b6",
+              "name": "RADIO CULTURE +242",
+              "city": "Congo",
+              "genre": "Music",
+              "tags": [
+                "africa",
+                "cg",
+                "congo"
+              ],
+              "streamUrl": "https://listen.radioking.com/radio/654067/stream/717661",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://radioking.com/",
+              "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:8dfba425-b058-4448-861a-07df86f877da",
+              "name": "Radio Universelle",
+              "city": "Congo",
+              "genre": "Music",
+              "tags": [
+                "africa",
+                "cg",
+                "congo"
+              ],
+              "streamUrl": "https://listen.radioking.com/radio/437315/stream/491360",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://radioking.com/",
+              "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "rb:e8c9361b-0dd0-4c08-902b-362168a549ec",
+              "name": "Radio pour le nouveau savoir",
+              "city": "Congo",
+              "genre": "Music",
+              "tags": [
+                "africa",
+                "cg",
+                "congo"
+              ],
+              "streamUrl": "https://listen.radioking.com/radio/314909/stream/362240",
+              "codec": "MP3",
+              "bitrate": "128 kbps",
+              "homepage": "https://radioking.com/",
+              "favicon": "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fradioking.com&size=128",
+              "official": false,
+              "source": "directory",
+              "verifiedAt": "2026-12-08"
+            }
+          ],
+          "note": "Radio Congo (national broadcaster) publishes no verified public audio stream; independent stations are listed."
+        },
+        {
+          "code": "ST",
+          "name": "São Tomé and Príncipe",
+          "stationCount": 4,
+          "stations": [
+            {
+              "id": "curated:r-dio-somos-todos-primos",
+              "name": "Rádio Somos Todos Primos",
+              "city": "São Tomé",
+              "genre": "Community",
+              "tags": [
+                "community",
+                "music",
+                "talk"
+              ],
+              "streamUrl": "http://s48.myradiostream.com:8000/listen.mp3",
+              "codec": "MP3",
+              "bitrate": "",
+              "homepage": "https://radioonline.com.pt/somos-todos-primos",
+              "favicon": "",
+              "official": false,
+              "source": "curated",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:radio-ecoa",
+              "name": "Radio Ecoa",
+              "city": "São Tomé",
+              "genre": "Community",
+              "tags": [
+                "community",
+                "music",
+                "talk"
+              ],
+              "streamUrl": "https://stream.zeno.fm/cofxggu5fb2vv",
+              "codec": "AAC",
+              "bitrate": "",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "curated",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:r-dio-braga",
+              "name": "Rádio Braga",
+              "city": "São Tomé",
+              "genre": "Music",
+              "tags": [
+                "music",
+                "culture",
+                "talk"
+              ],
+              "streamUrl": "https://stream.zeno.fm/msb59desrp8uv",
+              "codec": "AAC",
+              "bitrate": "",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "curated",
+              "verifiedAt": "2026-12-08"
+            },
+            {
+              "id": "curated:fsw-stp-not-cias-e-m-sicas",
+              "name": "FSW STP Notícias e Músicas",
+              "city": "São Tomé",
+              "genre": "Music",
+              "tags": [
+                "music",
+                "news",
+                "community"
+              ],
+              "streamUrl": "https://stream.zeno.fm/x65umc0squhvv",
+              "codec": "AAC",
+              "bitrate": "",
+              "homepage": "",
+              "favicon": "",
+              "official": false,
+              "source": "curated",
+              "verifiedAt": "2026-12-08"
+            }
+          ],
+          "note": "RNSTP (national radio) website was unreachable when checked; community and internet stations are listed."
+        }
+      ]
+    }
+  ],
+  "totalStations": 256,
+  "totalCountries": 29
+}
