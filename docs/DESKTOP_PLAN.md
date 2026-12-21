@@ -1,8 +1,9 @@
 # Radiyo Desktop — Rust + GPUI rewrite plan
 
-Status: plan for approval. No application code is written yet.
-Source app: `/Users/m/Documents/dev/radiyo` (Expo SDK 58 / React Native).
-New app: `/Users/m/Documents/dev/radiyo-desktop` (pure Rust, GPUI 0.3).
+Status: historical plan from the start of the desktop rewrite. The app is built; see the
+[README](../README.md) for current features, install steps and build notes.
+Source app: `radiyo` (Expo SDK 58 / React Native).
+New app: `radiyo-desktop` (pure Rust, GPUI 0.3).
 
 ## 1. What the source app does
 
